@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-16 08:49+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -60,16 +60,26 @@ msgid ""
 msgstr ""
 
 #: ../../../advanced/build_python_wheels.md:29
+msgid ""
+"Official wheels are published only for the Python versions VTK maintains. "
+"Wheels may still be built with an older Python, although doing so causes "
+"CMake to print a deprecation warning. While such builds are not tested, "
+"patches that fix them may be accepted. Such builds must leave "
+"`VTK_PYTHON_LIMITED_API` off, since the Limited API (abi3) build requires at "
+"least the version given by `VTK_PYTHON_LIMITED_API_VERSION`."
+msgstr ""
+
+#: ../../../advanced/build_python_wheels.md:36
 msgid "Modifying Version and/or Distribution Name"
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:31
+#: ../../../advanced/build_python_wheels.md:38
 msgid ""
 "When generating a wheel, you can modify the distribution name and/or add a "
 "suffix to the wheel version string."
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:34
+#: ../../../advanced/build_python_wheels.md:41
 msgid ""
 "By default, the distribution name is `vtk` though you can add a suffix via "
 "the `VTK_DIST_NAME_SUFFIX` CMake variable (e.g., set "
@@ -78,11 +88,11 @@ msgid ""
 "characters for further delimination in the suffix value. Example setting:"
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:40
+#: ../../../advanced/build_python_wheels.md:47
 msgid "set(VTK_DIST_NAME_SUFFIX \"foo\" CACHE STRING \"\")\n"
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:44
+#: ../../../advanced/build_python_wheels.md:51
 msgid ""
 "By default (outside of a CI release build), `dev0` is appended to the "
 "version of the package (e.g., `9.2.2.dev0`). This suffix can be controlled "
@@ -91,67 +101,84 @@ msgid ""
 "version string of the package."
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:50
+#: ../../../advanced/build_python_wheels.md:57
 msgid "set(VTK_VERSION_SUFFIX \"dev0\" CACHE STRING \"\")\n"
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:54
+#: ../../../advanced/build_python_wheels.md:61
 msgid "Generating the wheel SDK"
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:56
+#: ../../../advanced/build_python_wheels.md:63
 msgid ""
 "This is an optional step that may be useful if you need to build python "
 "extensions against the generated Python wheel."
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:58
+#: ../../../advanced/build_python_wheels.md:65
 msgid "Before building the vtk-sdk wheel, one must ensure that:"
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:59
+#: ../../../advanced/build_python_wheels.md:66
 msgid ""
 "`CMAKE_INSTALL_PREFIX` is defined to a meaningful value, DO **NOT** use the "
 "`--prefix` option of `cmake --install`!"
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:60
+#: ../../../advanced/build_python_wheels.md:67
 msgid ""
 "*Optional*: `VTK_VERSION_SUFFIX` is set to some meaningful value, see above "
 "for more information."
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:61
+#: ../../../advanced/build_python_wheels.md:68
 msgid ""
 "Install prefix is clean, all files in the install prefix will be packaged!"
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:62
+#: ../../../advanced/build_python_wheels.md:69
 msgid "VTK has been built with `VTK_WHEEL_BUILD=ON`."
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:63
+#: ../../../advanced/build_python_wheels.md:70
+msgid ""
+"VTK has been configured with `VTK_INSTALL_SDK=ON`, which defaults to `OFF` "
+"in wheel builds."
+msgstr ""
+
+#: ../../../advanced/build_python_wheels.md:71
 msgid ""
 "VTK has been installed, using `cmake --install` or by \"building\" the "
 "install target."
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:65
+#: ../../../advanced/build_python_wheels.md:73
 msgid ""
 "Then move to the `${CMAKE_BUILD_DIR}/wheel_sdks` directory and run the "
 "following command:</br>"
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:65
-#: ../../../advanced/build_python_wheels.md:70
+#: ../../../advanced/build_python_wheels.md:73
+#: ../../../advanced/build_python_wheels.md:85
 msgid "</br>"
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:66
+#: ../../../advanced/build_python_wheels.md:74
 msgid "python -m pip wheel .\n"
 msgstr ""
 
-#: ../../../advanced/build_python_wheels.md:70
+#: ../../../advanced/build_python_wheels.md:78
+msgid ""
+"The vtk-sdk wheel's `requires-python` starts at the oldest Python version "
+"VTK maintains, so pip refuses to build it with an older Python. To build it "
+"anyway:"
+msgstr ""
+
+#: ../../../advanced/build_python_wheels.md:81
+msgid "python -m pip wheel . --ignore-requires-python\n"
+msgstr ""
+
+#: ../../../advanced/build_python_wheels.md:85
 msgid ""
 "A `vtk_sdk-<version>-<pyabi>-<platform-tag>.whl` wheel will be generated in "
 "the `${CMAKE_BUILD_DIR}/wheel_sdks` folder.</br> Generated wheel is only "

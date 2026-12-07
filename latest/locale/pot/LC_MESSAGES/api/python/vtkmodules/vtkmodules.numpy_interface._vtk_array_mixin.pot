@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-12 17:12+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -58,12 +58,12 @@ msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:18
 msgid ""
-"{py:obj}`VTKDataArrayMixin <vtkmodules.numpy_interface._vtk_array_mixin."
-"VTKDataArrayMixin>`"
+"{py:obj}`VTKDataArrayMixin "
+"<vtkmodules.numpy_interface._vtk_array_mixin.VTKDataArrayMixin>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:20
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:47
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:91
 msgid "Shared base for VTK data array Python mixins (AOS, SOA)."
 msgstr ""
 
@@ -73,83 +73,131 @@ msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:30
 msgid ""
-"{py:obj}`make_override_registry <vtkmodules.numpy_interface._vtk_array_mixin."
-"make_override_registry>`"
+"{py:obj}`numpy_owns <vtkmodules.numpy_interface._vtk_array_mixin.numpy_owns>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:32
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:364
-msgid ""
-"Create an override dict + decorator for ``__array_function__`` dispatch."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:76
+msgid "Whether view starts in the memory of owner, a numpy array given to VTK."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:34
 msgid ""
-"{py:obj}`register_template_overrides <vtkmodules.numpy_interface."
-"_vtk_array_mixin.register_template_overrides>`"
+"{py:obj}`root_array <vtkmodules.numpy_interface._vtk_array_mixin.root_array>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:36
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:371
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:83
+msgid "The ndarray at the end of array's chain of bases."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:38
+msgid ""
+"{py:obj}`make_override_registry "
+"<vtkmodules.numpy_interface._vtk_array_mixin.make_override_registry>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:40
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:416
+msgid ""
+"Create an override dict + decorator for ``__array_function__`` dispatch."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:42
+msgid ""
+"{py:obj}`register_template_overrides "
+"<vtkmodules.numpy_interface._vtk_array_mixin.register_template_overrides>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:44
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:423
 msgid ""
 "Register a mixin as override for all dtype instantiations of a VTK template."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:40
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:48
+msgid "Data"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:54
+msgid ""
+"{py:obj}`STALE_VIEW_WARNING "
+"<vtkmodules.numpy_interface._vtk_array_mixin.STALE_VIEW_WARNING>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:60
 msgid "API"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:49
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:66
+msgid ""
+"'The underlying VTK array has reallocated its buffer. Any numpy view "
+"previously obtained from this ar...'"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:78
+msgid ""
+"VTK does not free memory it was given, so views of it stay valid when VTK "
+"reallocates."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:85
+msgid ""
+"numpy points every view of array at it (or at array itself), so it stays "
+"alive as long as any of them is in use."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:93
 msgid ""
 "Subclasses must provide ``__array__()``, ``GetNumberOfTuples()``, "
 "``GetNumberOfComponents()``, and ``GetDataType()`` (inherited from the VTK "
 "base class in the MRO)."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:53
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:63
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:137
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:97
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:107
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface._vtk_array_mixin.md:181
 msgid "None"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:74
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:118
 msgid "Store a weak reference to the owning dataset."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:76
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:120
 msgid ""
 "The reference must stay weak: this is a child-to-parent back reference, and "
 "a strong one would be pinned in vtkPythonUtil's ghost map once this wrapper "
 "is released, leaking the whole dataset."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:82
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:126
 msgid "Return the owning dataset (dereferenced from weak ref)."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:90
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:134
 msgid "Return the association type (POINT, CELL, etc.)."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:98
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:142
 msgid "Wrap a numpy result as VTKAOSArray preserving metadata."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:100
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:144
 msgid ""
 "Only wraps if result is an ndarray with same number of tuples. Returns plain "
 "ndarray/scalar otherwise."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:366
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:418
 msgid "Returns ``(registry_dict, register_decorator)``."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:368
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:420
 msgid "Usage::"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:370
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:422
 msgid ""
 "MY_OVERRIDE, _override_mine = make_override_registry()\n"
 "\n"
@@ -157,14 +205,14 @@ msgid ""
 "def _my_sum(a, axis=None, **kw): ...\n"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:373
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:425
 msgid ""
 "Parameters/home/runner/work/vtk-docs-l10n/vtk-docs-l10n/out/repo/Wrapping/"
-"Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:373: (INFO/1) "
+"Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:425: (INFO/1) "
 "Duplicate implicit target name: \"parameters\"."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:375
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/_vtk_array_mixin.py:427
 msgid ""
 "mixin_cls : type     The Python mixin class (e.g. VTKAOSArray). "
 "template_cls : VTK template class     The VTK template (e.g. "

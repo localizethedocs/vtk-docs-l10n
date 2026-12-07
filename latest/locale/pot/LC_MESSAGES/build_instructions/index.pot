@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-12 17:12+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: ../../../build_instructions/build.md:2
-#: ../../../build_instructions/build.md:248
+#: ../../../build_instructions/build.md:250
 msgid "Building"
 msgstr ""
 
@@ -186,14 +186,16 @@ msgstr ""
 #: ../../../build_instructions/build.md:89
 msgid ""
 "**Python** In order to use scripting, [Python][python] is required. The "
-"minimum supported version is **3.4**. The instructions are using the system "
+"minimum supported version is **3.10**. Custom builds may choose to use "
+"Python as low as 3.8 (the \"viable\" version), but there is no regular "
+"testing of unsupported versions. The instructions are using the system "
 "Python. On Ubuntu/Debian the required package is `python3-dev`. If you use a "
 "different Python implementation or a virtual environment make sure the "
 "environment you use is activated. On Ubuntu/Debian the required package for "
 "creating virtual environments is `python3-venv`."
 msgstr ""
 
-#: ../../../build_instructions/build.md:97
+#: ../../../build_instructions/build.md:99
 msgid ""
 "**Qt5** VTK uses Qt as its GUI library (if the relevant modules are "
 "enabled). Precompiled binaries are available on [Qt's website][qt-download]. "
@@ -201,7 +203,7 @@ msgid ""
 "compiler version used to build Qt. Version **5.9** or newer is required."
 msgstr ""
 
-#: ../../../build_instructions/build.md:103
+#: ../../../build_instructions/build.md:105
 msgid ""
 "**OSMesa** Off-screen Mesa can be used as a software-renderer for running "
 "VTK on a server without hardware OpenGL acceleration. This is usually "
@@ -211,7 +213,7 @@ msgid ""
 "and build instructions can be found on [its website][mesa]."
 msgstr ""
 
-#: ../../../build_instructions/build.md:122
+#: ../../../build_instructions/build.md:124
 msgid "Creating the Build Environment"
 msgstr ""
 
@@ -219,27 +221,27 @@ msgstr ""
 msgid "Windows"
 msgstr ""
 
-#: ../../../build_instructions/build.md:129
-#: ../../../build_instructions/build.md:165
+#: ../../../build_instructions/build.md:131
+#: ../../../build_instructions/build.md:167
 msgid "Install CMake"
 msgstr ""
 
-#: ../../../build_instructions/build.md:131
+#: ../../../build_instructions/build.md:133
 msgid "Install [Visual Studio Community Edition][visual-studio]"
 msgstr ""
 
-#: ../../../build_instructions/build.md:133
+#: ../../../build_instructions/build.md:135
 msgid ""
 "During installation select the \"desktop development with C++\" workload."
 msgstr ""
 
-#: ../../../build_instructions/build.md:135
+#: ../../../build_instructions/build.md:137
 msgid ""
 "Use \"x64 Native Tools Command Prompt\" for the installed Visual Studio "
 "version to configure with CMake and to build with ninja."
 msgstr ""
 
-#: ../../../build_instructions/build.md:138
+#: ../../../build_instructions/build.md:140
 msgid ""
 "Get [ninja][ninja]. Unzip the binary and put it in `PATH`. Note that newer "
 "Visual Studio releases come with a version of `ninja` already and should "
@@ -250,11 +252,11 @@ msgstr ""
 msgid "Linux (Ubuntu/Debian)"
 msgstr ""
 
-#: ../../../build_instructions/build.md:149
+#: ../../../build_instructions/build.md:151
 msgid "Install the following packages:"
 msgstr ""
 
-#: ../../../build_instructions/build.md:151
+#: ../../../build_instructions/build.md:153
 msgid ""
 "$ sudo apt install \\\n"
 "build-essential \\\n"
@@ -270,30 +272,30 @@ msgstr ""
 msgid "macOS"
 msgstr ""
 
-#: ../../../build_instructions/build.md:167
+#: ../../../build_instructions/build.md:169
 msgid "Install XCode"
 msgstr ""
 
-#: ../../../build_instructions/build.md:169
+#: ../../../build_instructions/build.md:171
 msgid "Ensure XCode command line tools are installed:"
 msgstr ""
 
-#: ../../../build_instructions/build.md:171
+#: ../../../build_instructions/build.md:173
 msgid "xcode-select --install\n"
 msgstr ""
 
-#: ../../../build_instructions/build.md:178
+#: ../../../build_instructions/build.md:180
 msgid ""
 "`ninja` is a more efficient alternative to `Makefiles` or Visual Studio "
 "solution files. The speed increase is the most noticeable when doing "
 "incremental build. `ninja` version 1.10.1 or higher is required."
 msgstr ""
 
-#: ../../../build_instructions/build.md:183
+#: ../../../build_instructions/build.md:185
 msgid "Configure"
 msgstr ""
 
-#: ../../../build_instructions/build.md:185
+#: ../../../build_instructions/build.md:187
 msgid ""
 "In order to build, CMake requires two steps, configure and build. VTK itself "
 "does not support what are known as in-source builds, so the first step is to "
@@ -304,16 +306,16 @@ msgstr ""
 msgid "Windows (Ninja)"
 msgstr ""
 
-#: ../../../build_instructions/build.md:194
+#: ../../../build_instructions/build.md:196
 msgid ""
 "Open \"x64 Native Tools Command Prompt\" for the installed Visual Studio:"
 msgstr ""
 
-#: ../../../build_instructions/build.md:196
+#: ../../../build_instructions/build.md:198
 msgid "ccmake -GNinja -S %HOMEPATH%\\vtk\\source -B %HOMEPATH%\\vtk\\build\n"
 msgstr ""
 
-#: ../../../build_instructions/build.md:200
+#: ../../../build_instructions/build.md:202
 msgid ""
 "Note that CMake GUI must also be launched from the \"Native Tools Command "
 "Prompt\"."
@@ -323,45 +325,45 @@ msgstr ""
 msgid "Windows (Visual Studio)"
 msgstr ""
 
-#: ../../../build_instructions/build.md:206
+#: ../../../build_instructions/build.md:208
 msgid "Use CMake to generate a Visual Studio solution file (`.sln`)."
 msgstr ""
 
-#: ../../../build_instructions/build.md:208
+#: ../../../build_instructions/build.md:210
 msgid ""
 "Open CMake GUI, either by typing `cmake-gui` on the command prompt or from "
 "the start-menu."
 msgstr ""
 
-#: ../../../build_instructions/build.md:209
+#: ../../../build_instructions/build.md:211
 msgid "Enter the source and build directories"
 msgstr ""
 
-#: ../../../build_instructions/build.md:210
+#: ../../../build_instructions/build.md:212
 msgid "Click `[Configure]`"
 msgstr ""
 
-#: ../../../build_instructions/build.md:211
+#: ../../../build_instructions/build.md:213
 msgid ""
 "You will now get a selection screen in which you can specify your "
 "\"generator\". Select the one you need."
 msgstr ""
 
-#: ../../../build_instructions/build.md:212
+#: ../../../build_instructions/build.md:214
 msgid ""
 "We are now presented with a few options that can be turned on or off as "
 "desired."
 msgstr ""
 
-#: ../../../build_instructions/build.md:213
+#: ../../../build_instructions/build.md:215
 msgid "Click `[Configure]` to apply the changes."
 msgstr ""
 
-#: ../../../build_instructions/build.md:214
+#: ../../../build_instructions/build.md:216
 msgid "Click `[Generate]`. This will populate the \"build\" sub-folder."
 msgstr ""
 
-#: ../../../build_instructions/build.md:215
+#: ../../../build_instructions/build.md:217
 msgid ""
 "Finally, click `[Open Project]` to open the generated solution in Visual "
 "Studio."
@@ -371,37 +373,37 @@ msgstr ""
 msgid "Linux/macOS"
 msgstr ""
 
-#: ../../../build_instructions/build.md:221
+#: ../../../build_instructions/build.md:223
 msgid ""
 "mkdir -p ~/vtk/build\n"
 "cd ~/vtk/build\n"
 "ccmake -GNinja ../path/to/vtk/source\n"
 msgstr ""
 
-#: ../../../build_instructions/build.md:227
+#: ../../../build_instructions/build.md:229
 msgid ""
 "The parameter `-GNinja` may be skipped to use the default generator (e.g "
 "`Unix Makefiles`)."
 msgstr ""
 
-#: ../../../build_instructions/build.md:231
+#: ../../../build_instructions/build.md:233
 msgid "**Missing dependencies**"
 msgstr ""
 
-#: ../../../build_instructions/build.md:234
+#: ../../../build_instructions/build.md:236
 msgid ""
 "CMake may not find all dependencies automatically in all cases. The steps "
 "needed to find any given package depends on the package itself."
 msgstr ""
 
-#: ../../../build_instructions/build.md:237
+#: ../../../build_instructions/build.md:239
 msgid ""
 "For general assistance, please see the documentation for [`find_package`'s "
 "search procedure][cmake-find_package-search] and [the relevant Find module]"
 "[cmake-modules-find] (as available)."
 msgstr ""
 
-#: ../../../build_instructions/build.md:245
+#: ../../../build_instructions/build.md:247
 msgid ""
 "Different features can be enabled/disabled by setting the [Build Settings]"
 "(build_settings.md) during the configure stage, one can even use presets "
@@ -409,26 +411,26 @@ msgid ""
 "argument."
 msgstr ""
 
-#: ../../../build_instructions/build.md:250
+#: ../../../build_instructions/build.md:252
 msgid "To build VTK:"
 msgstr ""
 
-#: ../../../build_instructions/build.md:257
+#: ../../../build_instructions/build.md:259
 msgid "cmake --build %HOMEPATH%\\vtk\\build --config Release\n"
 msgstr ""
 
-#: ../../../build_instructions/build.md:264
+#: ../../../build_instructions/build.md:266
 msgid "Open the generated solution file."
 msgstr ""
 
-#: ../../../build_instructions/build.md:266
+#: ../../../build_instructions/build.md:268
 msgid "Set the configuration to \"Release\""
 msgstr ""
 
-#: ../../../build_instructions/build.md:268
+#: ../../../build_instructions/build.md:270
 msgid "On the menu bar, choose `Build`, and then choose `Build Solution`."
 msgstr ""
 
-#: ../../../build_instructions/build.md:273
+#: ../../../build_instructions/build.md:275
 msgid "cmake --build ~/vtk/build\n"
 msgstr ""
