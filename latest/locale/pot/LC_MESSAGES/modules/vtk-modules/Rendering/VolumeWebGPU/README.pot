@@ -8,10 +8,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:43+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -184,18 +185,30 @@ msgstr ""
 
 #: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:86
 msgid ""
-"No volume is bound as a texture of its own. Every volume is cut into bricks "
-"of `vtkWebGPUVolumeRayCastCoordinator::PoolBrickSize` voxels a side, the "
-"bricks that are resident live in one shared pool texture (`Private/"
-"vtkWebGPUVolumeBrickPool.h`), and a page table says which pool slot holds "
-"which brick. There are two pools, one for eight bit scalars and one for "
-"floats, so how many volumes a pass can hold is a question about the "
-"parameter buffer rather than about texture bindings, and how much data they "
-"hold is a question about the pool budget rather than about any single "
-"texture."
+"A volume that is drawn alone and fits in `BrickPoolSizeMB` megabytes is kept "
+"whole: one texture, a texel to a voxel, bound where the pool of its kind "
+"would be. Nothing is copied into bricks on the way, most arrays are sent "
+"from where they lie, and a sample is one read with no page table to ask "
+"first. A volume that is streamed, that has voxels hidden, that is larger "
+"than the budget or than 2048 voxels along an axis, or that shares the pass "
+"with another volume is cut up as described below. Setting "
+"`VTK_WEBGPU_VOLUME_NO_WHOLE_TEXTURE` in the environment cuts every volume up."
 msgstr ""
 
 #: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:95
+msgid ""
+"Any other volume is cut into bricks of "
+"`vtkWebGPUVolumeRayCastCoordinator::PoolBrickSize` voxels a side, the bricks "
+"that are resident live in one shared pool texture (`Private/"
+"vtkWebGPUVolumeBrickPool.h`), and a page table says which pool slot holds "
+"which brick. There is one pool per way of storing scalars, eight bit and "
+"float among them, so how many volumes a pass can hold is a question about "
+"the parameter buffer rather than about texture bindings, and how much data "
+"they hold is a question about the pool budget rather than about any single "
+"texture."
+msgstr ""
+
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:104
 msgid ""
 "Each slot carries a one voxel apron around its brick, taken from the brick's "
 "neighbours. That is what makes the cutting invisible: the eight texels the "
@@ -207,7 +220,20 @@ msgid ""
 "directly."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:103
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:112
+msgid ""
+"A single component of sixteen bit integers, signed or not, is stored as its "
+"two bytes in a two channel eight bit pool. Each byte is filtered on its own "
+"and the shader puts the integer back together, which gives what filtering "
+"the integers would have given because the filter is a weighted sum. That "
+"halves what such a volume takes to upload and to keep against the float "
+"pool, without asking the device for a sixteen bit normalized format it may "
+"not have. Setting `VTK_WEBGPU_VOLUME_NO_SHORT_POOL` in the environment sends "
+"such volumes to the float pool instead, for a device that filters bytes too "
+"coarsely for this."
+msgstr ""
+
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:121
 msgid ""
 "The pool holds `BrickPoolSizeMB` megabytes at most, and grows only as far as "
 "the volumes in the scene actually need. When they need more than that, the "
@@ -221,18 +247,18 @@ msgid ""
 "whether the last frame got everything it asked for."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:114
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:132
 msgid "Streaming, and never reading a volume whole"
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:116
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:134
 msgid ""
 "Residency decides what is kept on the device out of a volume that has been "
 "read. Streaming asks the question one stage earlier: what is worth reading "
 "at all."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:119
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:137
 msgid ""
 "When the source of an input publishes "
 "`vtkStreamingDemandDrivenPipeline::CAN_PRODUCE_SUB_EXTENT()` and the volume "
@@ -245,7 +271,7 @@ msgid ""
 "that brick's extent grown by its apron."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:129
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:147
 msgid ""
 "What that costs is knowing the volume before reading it. The scalar range, "
 "which the transfer functions are tabulated over, has to come from the "
@@ -259,7 +285,7 @@ msgid ""
 "brick."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:139
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:157
 msgid ""
 "An input with a mask, a second transfer function axis array, cell scalars or "
 "ghost arrays is read whole however large it is: the first two are whole "
@@ -270,11 +296,11 @@ msgid ""
 "something upstream of the input changes, at which point it is asked again."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:147
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:165
 msgid "Interpolation, and the finished colour"
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:149
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:167
 msgid ""
 "`vtkVolumeProperty::InterpolationType` picks between reading the nearest "
 "voxel and interpolating between the eight around it. Nearest does not need a "
@@ -283,7 +309,7 @@ msgid ""
 "that vtkVolumeProperty starts at nearest, not at linear."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:155
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:173
 msgid ""
 "`vtkGPUVolumeRayCastMapper::FinalColorWindow` and `FinalColorLevel` put a "
 "window and level over the finished colour, as a scale of one over the window "
@@ -293,11 +319,11 @@ msgid ""
 "volume, so the primary input settles them."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:162
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:180
 msgid "Finding empty space"
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:164
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:182
 msgid ""
 "Where a volume is empty is a finer question than what is worth keeping on "
 "the device, so it is asked at a different scale. Each input is measured in "
@@ -313,7 +339,7 @@ msgid ""
 "empty."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:176
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:194
 msgid ""
 "Opacity is corrected for the distance a step actually travels, so a cell of "
 "uniform material composites to the same colour however coarsely it is "
@@ -323,18 +349,18 @@ msgid ""
 "look at the scalars rather than at what the transfer functions make of them."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:183
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:201
 msgid "Limits"
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:185
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:203
 msgid ""
 "Twelve volumes per renderer per pass, set by how many the shared parameter "
 "buffer describes. Anything beyond that is not drawn, with a warning. This is "
 "a limit on how many volumes, not on how large they are."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:188
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:206
 msgid ""
 "Six lights per renderer, six clipping planes per volume and sixteen iso "
 "values. These are the lengths of fixed arrays in the shader's uniform "
@@ -344,7 +370,7 @@ msgid ""
 "`vtkWebGPUVolumeRayCastCoordinatorInternals.cxx`."
 msgstr ""
 
-#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:194
+#: ../../../modules/vtk-modules/Rendering/VolumeWebGPU/README.md:212
 msgid ""
 "Rectilinear grids, volumetric scattering and reduced image sample distances "
 "are not implemented."
