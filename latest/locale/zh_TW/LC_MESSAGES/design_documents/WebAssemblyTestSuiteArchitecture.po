@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-12 17:12+0000\n"
+"POT-Creation-Date: 2026-11-30 20:43+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -70,113 +70,123 @@ msgid ""
 msgstr ""
 
 #: ../../../../../CMake/wasm/TestSuiteArchitecture.md:22
+msgid ""
+"Tests that intentionally log errors can add `WASM_ALLOW_ERROR_OUTPUT` to "
+"their `vtk_add_test_cxx` test options. This passes "
+"`TESTING_WASM_ALLOW_ERROR_OUTPUT` to the CMake runner with `-D`; the default "
+"is off. The browser still logs these messages but uses the test's exit "
+"status instead of failing on error text. JavaScript exceptions and unhandled "
+"promise rejections still fail the test."
+msgstr ""
+
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:28
 msgid "Routes:"
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:24
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:30
 msgid "`/dump?file=/path/to/file.ext`:"
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:26
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:32
 msgid ""
 "**Request description**: wasm unit test initiates a POST with the full path "
 "of a file in its query parameters and sends the entire contents of the "
 "output file in the POST content."
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:28
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:34
 msgid ""
 "**Expected response**: No response needed if parameters are valid. 'Invalid "
 "query for /dump' if query parameters are invalid."
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:30
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:36
 msgid "`/preload?file=[Drive:]/path/to/host_file.ext`:"
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:32
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:38
 msgid ""
 "**Request description**: wasm unit test initiates a GET with the full path "
 "of a file on the host filesystem in its query parameters."
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:34
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:40
 msgid ""
 "**Expected response**: The entire contents of the requested file if it "
 "exists. 'File not found' if the file does not exist."
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:36
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:42
 msgid "`/favicon.ico`:"
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:38
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:44
 msgid "**Request description**: Browser requests the favicon for the server."
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:40
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:46
 msgid "**Expected response**: An empty response with 200 OK status is fine."
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:42
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:48
 msgid "`/VTK<ModuleName>/test.html`:"
 msgstr "`/VTK<ModuleName>/test.html`："
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:44
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:50
 msgid ""
 "**Request description**: Browser requests the test HTML page for a given VTK "
 "module."
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:46
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:52
 msgid ""
 "**Expected response**: The HTML page that loads the corresponding wasm "
 "module and runs the tests."
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:48
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:54
 msgid "`/VTK<ModuleName>/vtk<ModuleName>CxxTests.js`:"
 msgstr "`/VTK<ModuleName>/vtk<ModuleName>CxxTests.js`:"
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:50
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:56
 msgid ""
 "**Request description**: Browser requests the wasm JS file for a given VTK "
 "module."
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:52
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:58
 msgid ""
 "**Expected response**: The wasm JS file that contains the compiled "
 "WebAssembly module and its JavaScript glue code. This file is located in the "
 "CMake build directory under `${CMAKE_RUNTIME_OUTPUT_DIRECTORY}`."
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:54
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:60
 msgid "Reference Client-side implementation in VTK:"
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:56
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:62
 msgid ""
 "[vtkEmscriptenTestUtilities.h](https://gitlab.kitware.com/vtk/vtk/-/blob/"
 "master/Testing/Core/vtkEmscriptenTestUtilities.h)"
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:57
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:63
 msgid ""
 "[vtkEmscriptenTestUtilities.cxx](https://gitlab.kitware.com/vtk/vtk/-/blob/"
 "master/Testing/Core/vtkEmscriptenTestUtilities.cxx)"
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:58
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:64
 msgid ""
 "[vtkEmscriptenTestUtilities.js](https://gitlab.kitware.com/vtk/vtk/-/blob/"
 "master/Testing/Core/vtkEmscriptenTestUtilities.js)"
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:60
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:66
 msgid "Reference Server-side implementation in VTK:"
 msgstr ""
 
-#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:62
+#: ../../../../../CMake/wasm/TestSuiteArchitecture.md:68
 msgid "The `server.js` implements the `/dump` request."
 msgstr ""
