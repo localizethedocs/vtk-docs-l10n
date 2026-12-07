@@ -1,0 +1,58 @@
+# {py:mod}`vtkmodules.util`
+
+```{py:module} vtkmodules.util
+```
+
+```{autodoc2-docstring} vtkmodules.util
+:allowtitles:
+```
+
+## Submodules
+
+```{toctree}
+:titlesonly:
+:maxdepth: 1
+
+vtkmodules.util.execution_model
+vtkmodules.util.keys
+vtkmodules.util.vtkImageImportFromArray
+vtkmodules.util.vtkAlgorithm
+vtkmodules.util.vtkConstants
+vtkmodules.util.vtkImageExportToArray
+vtkmodules.util.colors
+vtkmodules.util.pickle_support
+vtkmodules.util.data_model
+vtkmodules.util.data_array_selection
+vtkmodules.util.functions
+vtkmodules.util.misc
+vtkmodules.util.vtkVariant
+vtkmodules.util.xarray_support
+vtkmodules.util.vtkMethodParser
+vtkmodules.util.numpy_support
+```
+
+## Package Contents
+
+### Data
+
+````{list-table}
+:class: autosummary longtable
+:align: left
+
+* - {py:obj}`__all__ <vtkmodules.util.__all__>`
+  - ```{autodoc2-docstring} vtkmodules.util.__all__
+    :summary:
+    ```
+````
+
+### API
+
+````{py:data} __all__
+:canonical: vtkmodules.util.__all__
+:value: >
+   ['colors', 'misc', 'vtkConstants', 'vtkImageExportToArray', 'vtkImageImportFromArray', 'vtkMethodPar...
+
+```{autodoc2-docstring} vtkmodules.util.__all__
+```
+
+````
