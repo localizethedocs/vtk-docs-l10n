@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-12 17:12+0000\n"
+"POT-Creation-Date: 2026-12-15 04:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -50,12 +50,12 @@ msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:18
 msgid ""
-"{py:obj}`VTKPartitionedArray <vtkmodules.numpy_interface."
-"vtk_partitioned_array.VTKPartitionedArray>`"
+"{py:obj}`VTKPartitionedArray "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.VTKPartitionedArray>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:20
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:287
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:474
 msgid ""
 "This class manages a set of arrays of the same name contained within a "
 "composite dataset. Its main purpose is to provide a Numpy-type interface to "
@@ -69,12 +69,12 @@ msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:22
 msgid ""
-"{py:obj}`VTKPartitionedPoints <vtkmodules.numpy_interface."
-"vtk_partitioned_array.VTKPartitionedPoints>`"
+"{py:obj}`VTKPartitionedPoints "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.VTKPartitionedPoints>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:24
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1296
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1541
 msgid "Composite-dataset analog of ``vtkPoints``."
 msgstr ""
 
@@ -84,357 +84,566 @@ msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:34
 msgid ""
-"{py:obj}`bitwise_or <vtkmodules.numpy_interface.vtk_partitioned_array."
-"bitwise_or>`"
+"{py:obj}`_block_shape "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._block_shape>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:36
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1003
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:302
+msgid ""
+"The shape of a block. Uses the block's own shape when it has one: "
+"numpy.shape() would make implicit VTK arrays compute all their values."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:38
+msgid ""
+"{py:obj}`_block_dtype "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._block_dtype>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:40
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:309
+msgid "The dtype of a block, which can be a Python number."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:42
+msgid ""
+"{py:obj}`_block_len "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._block_len>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:44
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:316
+msgid "Number of tuples in a block: 0 for NoneArray, 1 for a scalar."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:46
+msgid ""
+"{py:obj}`_block_values "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._block_values>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:48
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:323
+msgid "A block as something that can be indexed along its first axis."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:50
+msgid ""
+"{py:obj}`_same_blocks "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._same_blocks>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:52
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:330
+msgid "Whether two partitioned arrays split their tuples the same way."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:54
+msgid ""
+"{py:obj}`_is_per_block "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._is_per_block>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:56
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:337
+msgid ""
+"Whether array holds per-block results, as the *_per_block() functions of "
+"vtkmodules.util.functions return them: a block holds values for its whole "
+"block, such as the sums of its tuples, not values per tuple."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:58
+msgid ""
+"{py:obj}`_mark_per_block "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._mark_per_block>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:60
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:344
+msgid "Mark a partitioned array as holding per-block results. Returns it."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:62
+msgid ""
+"{py:obj}`_per_block_results "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._per_block_results>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:64
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:351
+msgid ""
+"Whether two partitioned arrays pair block by block: one of them holds per-"
+"block results (a block of sum_per_block() holds the sums of one block, one "
+"of count_per_block() its count) and they have as many blocks. Their lengths "
+"can't tell: the per-block means of 3-component tuples in 2 blocks are as "
+"long as 6 tuples."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:66
+msgid ""
+"{py:obj}`_with_ndim "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._with_ndim>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:68
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:358
+msgid ""
+"A block given leading dimensions of size 1 up to ndim. Paired with per-block "
+"results, a block's operator then broadcasts as numpy does: it would pair a 1-"
+"D operand as long as its tuples with the tuples, so the means of a 3-tuple "
+"block would go with its tuples, not its components."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:70
+msgid ""
+"{py:obj}`_pair_per_block "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._pair_per_block>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:72
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:365
+msgid ""
+"op applied to the blocks of each block index, given as many dimensions as "
+"numpy would give them; NoneArray where any is NoneArray."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:74
+msgid ""
+"{py:obj}`_as_operand "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._as_operand>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:76
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:372
+msgid ""
+"Turn sequences such as lists and ranges into arrays; leave arrays, VTK "
+"arrays and scalars as they are."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:78
+msgid ""
+"{py:obj}`_with_mask_support "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._with_mask_support>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:80
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:379
+msgid ""
+"A VTK block's operators convert a masked operand to a plain array, which "
+"drops its mask; give them the block as a numpy array instead."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:82
+msgid ""
+"{py:obj}`_is_block_index "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._is_block_index>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:84
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:386
+msgid ""
+"Whether index is per-block indices, one partitioned array per dimension, as "
+"numpy.nonzero() returns them."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:86
+msgid ""
+"{py:obj}`_broadcast_value "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._broadcast_value>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:88
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:393
+msgid "numpy.broadcast_to(), keeping the mask of a masked array."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:90
+msgid ""
+"{py:obj}`_join_blocks "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._join_blocks>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:92
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:400
+msgid ""
+"The values of a partitioned array as one array. Keeps the masks of masked "
+"blocks, which numpy.asarray() drops."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:94
+msgid ""
+"{py:obj}`_write_block "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._write_block>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:96
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:407
+msgid ""
+"array[bi] = value for a block and a tuple of index arrays. The setter of SOA "
+"arrays takes rows and one component, so write those one by one."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:98
+msgid ""
+"{py:obj}`_operand_dtype "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._operand_dtype>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:100
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:414
+msgid ""
+"The dtype numpy would see for an operand of where(), or the operand itself "
+"for a Python number, which numpy treats as weakly typed."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:102
+msgid ""
+"{py:obj}`bitwise_or "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.bitwise_or>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:104
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1248
 msgid ""
 "Implements element by element or (bitwise, | in C/C++) operation. If one of "
 "the arrays is a NoneArray, this will return the array that is not NoneArray, "
 "treating NoneArray as 0 in the or operation."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:38
-msgid ""
-"{py:obj}`_as_numpy_would <vtkmodules.numpy_interface.vtk_partitioned_array."
-"_as_numpy_would>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:40
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1010
-msgid "Give a reduction *result* the dtype numpy's *func* would give."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:42
-msgid "{py:obj}`sum <vtkmodules.numpy_interface.vtk_partitioned_array.sum>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:44
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1017
-msgid "Local (non-parallel) sum dispatched from numpy.sum()."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:46
-msgid "{py:obj}`max <vtkmodules.numpy_interface.vtk_partitioned_array.max>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:48
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1024
-msgid "Local (non-parallel) max dispatched from numpy.max()."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:50
-msgid "{py:obj}`min <vtkmodules.numpy_interface.vtk_partitioned_array.min>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:52
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1031
-msgid "Local (non-parallel) min dispatched from numpy.min()."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:54
-msgid "{py:obj}`all <vtkmodules.numpy_interface.vtk_partitioned_array.all>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:56
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1038
-msgid "Local (non-parallel) all dispatched from numpy.all()."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:58
-msgid "{py:obj}`mean <vtkmodules.numpy_interface.vtk_partitioned_array.mean>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:60
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1045
-msgid "Local (non-parallel) mean dispatched from numpy.mean()."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:62
-msgid "{py:obj}`var <vtkmodules.numpy_interface.vtk_partitioned_array.var>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:64
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1052
-msgid "Local (non-parallel) var dispatched from numpy.var()."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:66
-msgid "{py:obj}`std <vtkmodules.numpy_interface.vtk_partitioned_array.std>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:68
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1059
-msgid "Local (non-parallel) std dispatched from numpy.std()."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:70
-msgid ""
-"{py:obj}`shape <vtkmodules.numpy_interface.vtk_partitioned_array.shape>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:72
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1066
-msgid "Returns the shape (dimensions) of an array."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:74
-msgid ""
-"{py:obj}`flatnonzero <vtkmodules.numpy_interface.vtk_partitioned_array."
-"flatnonzero>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:76
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1073
-msgid ""
-"Return indices that are non-zero in the flattened version of the input array."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:78
-msgid ""
-"{py:obj}`_like_VTKPartitionedArray <vtkmodules.numpy_interface."
-"vtk_partitioned_array._like_VTKPartitionedArray>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:80
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1080
-msgid "Helper to construct like-structured VTKPartitionedArray."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:82
-msgid ""
-"{py:obj}`_argreduce_VTKPartitionedArray <vtkmodules.numpy_interface."
-"vtk_partitioned_array._argreduce_VTKPartitionedArray>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:84
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1087
-msgid "Block-wise argmin/argmax without materializing the whole array."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:86
-msgid ""
-"{py:obj}`_cumulative_VTKPartitionedArray <vtkmodules.numpy_interface."
-"vtk_partitioned_array._cumulative_VTKPartitionedArray>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:88
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1094
-msgid "Block-wise cumulative scan, carrying the running total across blocks."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:90
-msgid ""
-"{py:obj}`zeros_like <vtkmodules.numpy_interface.vtk_partitioned_array."
-"zeros_like>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:92
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1101
-msgid ""
-"Create a new VTKPartitionedArray filled with 0 of the same shape as array."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:94
-msgid ""
-"{py:obj}`ones_like <vtkmodules.numpy_interface.vtk_partitioned_array."
-"ones_like>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:96
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1108
-msgid ""
-"Create a new VTKPartitionedArray filled with 1 of the same shape as array."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:98
-msgid ""
-"{py:obj}`empty_like <vtkmodules.numpy_interface.vtk_partitioned_array."
-"empty_like>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:100
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1115
-msgid ""
-"Create a new uninitialized VTKPartitionedArray of the same shape as array."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:102
-msgid ""
-"{py:obj}`nonzero <vtkmodules.numpy_interface.vtk_partitioned_array.nonzero>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:104
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1122
-msgid ""
-"Return the indices of the non-zero elements of the input array. Indices are "
-"local to each chunk."
-msgstr ""
-
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:106
 msgid ""
-"{py:obj}`where <vtkmodules.numpy_interface.vtk_partitioned_array.where>`"
+"{py:obj}`_as_numpy_would "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._as_numpy_would>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:108
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1129
-msgid ""
-"Returns the location (indices) of an array where the given expression is "
-"true. Indices are local to each chunk. For scalars, it returns a single "
-"array of indices. For vectors and matrices, it returns two arrays: first "
-"with tuple indices, second with component indices. The output of this method "
-"can be used to extract the values from the array also by using it as the "
-"index of the [] operator."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1255
+msgid "Give a reduction *result* the dtype numpy's *func* would give."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:110
-msgid "{py:obj}`isin <vtkmodules.numpy_interface.vtk_partitioned_array.isin>`"
+msgid "{py:obj}`sum <vtkmodules.numpy_interface.vtk_partitioned_array.sum>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:112
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1136
-msgid ""
-"Test whether each element of a 1-D array is also present in a second array."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1262
+msgid "Local (non-parallel) sum dispatched from numpy.sum()."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:114
-msgid "{py:obj}`any <vtkmodules.numpy_interface.vtk_partitioned_array.any>`"
+msgid "{py:obj}`max <vtkmodules.numpy_interface.vtk_partitioned_array.max>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:116
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1143
-msgid "Local (non-parallel) any dispatched from numpy.any()."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1269
+msgid "Local (non-parallel) max dispatched from numpy.max()."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:118
-msgid "{py:obj}`prod <vtkmodules.numpy_interface.vtk_partitioned_array.prod>`"
+msgid "{py:obj}`min <vtkmodules.numpy_interface.vtk_partitioned_array.min>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:120
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1150
-msgid "Local (non-parallel) prod dispatched from numpy.prod()."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1276
+msgid "Local (non-parallel) min dispatched from numpy.min()."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:122
-msgid ""
-"{py:obj}`round_ <vtkmodules.numpy_interface.vtk_partitioned_array.round_>`"
+msgid "{py:obj}`all <vtkmodules.numpy_interface.vtk_partitioned_array.all>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:124
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1157
-msgid "Per-block round dispatched from numpy.round()."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1283
+msgid "Local (non-parallel) all dispatched from numpy.all()."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:126
-msgid "{py:obj}`clip <vtkmodules.numpy_interface.vtk_partitioned_array.clip>`"
+msgid "{py:obj}`mean <vtkmodules.numpy_interface.vtk_partitioned_array.mean>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:128
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1164
-msgid "Per-block clip dispatched from numpy.clip()."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1290
+msgid "Local (non-parallel) mean dispatched from numpy.mean()."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:130
-msgid "{py:obj}`sort <vtkmodules.numpy_interface.vtk_partitioned_array.sort>`"
+msgid "{py:obj}`var <vtkmodules.numpy_interface.vtk_partitioned_array.var>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:132
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1171
-msgid "Sort dispatched from numpy.sort(). Per-block for axis != 0."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1297
+msgid "Local (non-parallel) var dispatched from numpy.var()."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:134
-msgid ""
-"{py:obj}`argmin <vtkmodules.numpy_interface.vtk_partitioned_array.argmin>`"
+msgid "{py:obj}`std <vtkmodules.numpy_interface.vtk_partitioned_array.std>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:136
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1178
-msgid "argmin dispatched from numpy.argmin(). Computed block by block."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1304
+msgid "Local (non-parallel) std dispatched from numpy.std()."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:138
 msgid ""
-"{py:obj}`argmax <vtkmodules.numpy_interface.vtk_partitioned_array.argmax>`"
+"{py:obj}`shape <vtkmodules.numpy_interface.vtk_partitioned_array.shape>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:140
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1185
-msgid "argmax dispatched from numpy.argmax(). Computed block by block."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1311
+msgid "Returns the shape (dimensions) of an array."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:142
 msgid ""
-"{py:obj}`cumsum <vtkmodules.numpy_interface.vtk_partitioned_array.cumsum>`"
+"{py:obj}`flatnonzero "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.flatnonzero>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:144
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1192
-msgid "cumsum dispatched from numpy.cumsum(). Computed block by block."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1318
+msgid ""
+"Return indices that are non-zero in the flattened version of the input array."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:146
 msgid ""
-"{py:obj}`cumprod <vtkmodules.numpy_interface.vtk_partitioned_array.cumprod>`"
+"{py:obj}`_like_VTKPartitionedArray "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._like_VTKPartitionedArray>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:148
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1199
-msgid "cumprod dispatched from numpy.cumprod(). Computed block by block."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1325
+msgid "Helper to construct like-structured VTKPartitionedArray."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:150
-msgid "{py:obj}`dot <vtkmodules.numpy_interface.vtk_partitioned_array.dot>`"
+msgid ""
+"{py:obj}`_argreduce_VTKPartitionedArray "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._argreduce_VTKPartitionedArray>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:152
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1206
-msgid "Dot product, computed block by block when the operands line up."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1332
+msgid "Block-wise argmin/argmax without materializing the whole array."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:154
-msgid "{py:obj}`norm <vtkmodules.numpy_interface.vtk_partitioned_array.norm>`"
+msgid ""
+"{py:obj}`_cumulative_VTKPartitionedArray "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._cumulative_VTKPartitionedArray>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:156
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1213
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1339
+msgid "Block-wise cumulative scan, carrying the running total across blocks."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:158
+msgid ""
+"{py:obj}`zeros_like "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.zeros_like>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:160
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1346
+msgid ""
+"Create a new VTKPartitionedArray filled with 0 of the same shape as array."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:162
+msgid ""
+"{py:obj}`ones_like "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.ones_like>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:164
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1353
+msgid ""
+"Create a new VTKPartitionedArray filled with 1 of the same shape as array."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:166
+msgid ""
+"{py:obj}`empty_like "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.empty_like>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:168
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1360
+msgid ""
+"Create a new uninitialized VTKPartitionedArray of the same shape as array."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:170
+msgid ""
+"{py:obj}`nonzero <vtkmodules.numpy_interface.vtk_partitioned_array.nonzero>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:172
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1367
+msgid "Return the indices of the non-zero elements of the input array."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:174
+msgid ""
+"{py:obj}`where <vtkmodules.numpy_interface.vtk_partitioned_array.where>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:176
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1374
+msgid ""
+"``where(condition)`` is ``nonzero(condition)``: per dimension, a "
+"VTKPartitionedArray of indices local to each block."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:178
+msgid "{py:obj}`isin <vtkmodules.numpy_interface.vtk_partitioned_array.isin>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:180
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1381
+msgid ""
+"Test whether each element of a 1-D array is also present in a second array."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:182
+msgid "{py:obj}`any <vtkmodules.numpy_interface.vtk_partitioned_array.any>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:184
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1388
+msgid "Local (non-parallel) any dispatched from numpy.any()."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:186
+msgid "{py:obj}`prod <vtkmodules.numpy_interface.vtk_partitioned_array.prod>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:188
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1395
+msgid "Local (non-parallel) prod dispatched from numpy.prod()."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:190
+msgid ""
+"{py:obj}`round_ <vtkmodules.numpy_interface.vtk_partitioned_array.round_>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:192
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1402
+msgid "Per-block round dispatched from numpy.round()."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:194
+msgid "{py:obj}`clip <vtkmodules.numpy_interface.vtk_partitioned_array.clip>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:196
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1409
+msgid "Per-block clip dispatched from numpy.clip()."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:198
+msgid "{py:obj}`sort <vtkmodules.numpy_interface.vtk_partitioned_array.sort>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:200
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1416
+msgid "Sort dispatched from numpy.sort(). Per-block for axis != 0."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:202
+msgid ""
+"{py:obj}`argmin <vtkmodules.numpy_interface.vtk_partitioned_array.argmin>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:204
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1423
+msgid "argmin dispatched from numpy.argmin(). Computed block by block."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:206
+msgid ""
+"{py:obj}`argmax <vtkmodules.numpy_interface.vtk_partitioned_array.argmax>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:208
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1430
+msgid "argmax dispatched from numpy.argmax(). Computed block by block."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:210
+msgid ""
+"{py:obj}`cumsum <vtkmodules.numpy_interface.vtk_partitioned_array.cumsum>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:212
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1437
+msgid "cumsum dispatched from numpy.cumsum(). Computed block by block."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:214
+msgid ""
+"{py:obj}`cumprod <vtkmodules.numpy_interface.vtk_partitioned_array.cumprod>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:216
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1444
+msgid "cumprod dispatched from numpy.cumprod(). Computed block by block."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:218
+msgid "{py:obj}`dot <vtkmodules.numpy_interface.vtk_partitioned_array.dot>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:220
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1451
+msgid "Dot product, computed block by block when the operands line up."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:222
+msgid "{py:obj}`norm <vtkmodules.numpy_interface.vtk_partitioned_array.norm>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:224
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1458
 msgid ""
 "Vector norm. The default 2-norm over every element is the sum of the per-"
 "block sums of squares, so no block leaves its own memory. Other norms and "
 "axis arguments materialize once."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:158
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:226
 msgid ""
 "{py:obj}`unique <vtkmodules.numpy_interface.vtk_partitioned_array.unique>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:160
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1220
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:228
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1465
 msgid "unique dispatched from numpy.unique()."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:162
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:230
 msgid ""
-"{py:obj}`concatenate <vtkmodules.numpy_interface.vtk_partitioned_array."
-"concatenate>`"
+"{py:obj}`concatenate "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.concatenate>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:164
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1227
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:232
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1472
 msgid "Concatenate all blocks of composite arrays into a flat array."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:166
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:234
 msgid ""
-"{py:obj}`expand_dims <vtkmodules.numpy_interface.vtk_partitioned_array."
-"expand_dims>`"
+"{py:obj}`expand_dims "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.expand_dims>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:168
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1234
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:236
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1479
 msgid ""
 "Insert a new dimension, corresponding to a given position in the array "
 "shape. In VTK, this function's main use is to enable an operator to work on "
@@ -442,133 +651,133 @@ msgid ""
 "component of a vector by the magnitude of that vector. You might try this:"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:170
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:238
 msgid ""
-"{py:obj}`count_nonzero <vtkmodules.numpy_interface.vtk_partitioned_array."
-"count_nonzero>`"
+"{py:obj}`count_nonzero "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.count_nonzero>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:172
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1241
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:240
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1486
 msgid "Per-block count_nonzero, results summed."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:174
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:242
 msgid ""
-"{py:obj}`full_like <vtkmodules.numpy_interface.vtk_partitioned_array."
-"full_like>`"
+"{py:obj}`full_like "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.full_like>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:176
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1248
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:244
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1493
 msgid "Per-block full_like."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:178
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:246
 msgid "{py:obj}`copy <vtkmodules.numpy_interface.vtk_partitioned_array.copy>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:180
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1255
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:248
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1500
 msgid "Per-block copy."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:182
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:250
 msgid ""
 "{py:obj}`average <vtkmodules.numpy_interface.vtk_partitioned_array.average>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:184
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1262
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:252
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1507
 msgid "Per-block weighted average."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:186
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:254
 msgid ""
-"{py:obj}`histogram <vtkmodules.numpy_interface.vtk_partitioned_array."
-"histogram>`"
+"{py:obj}`histogram "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.histogram>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:188
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1269
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:256
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1514
 msgid "Per-block histogram with consistent bins, counts summed."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:190
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:258
 msgid ""
-"{py:obj}`bincount <vtkmodules.numpy_interface.vtk_partitioned_array."
-"bincount>`"
+"{py:obj}`bincount "
+"<vtkmodules.numpy_interface.vtk_partitioned_array.bincount>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:192
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1276
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:260
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1521
 msgid "Per-block bincount, counts summed."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:196
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:264
 msgid "Data"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:202
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:270
 msgid ""
-"{py:obj}`_builtin_min <vtkmodules.numpy_interface.vtk_partitioned_array."
-"_builtin_min>`"
+"{py:obj}`_builtin_min "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._builtin_min>`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:206
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:274
 msgid ""
-"{py:obj}`_builtin_max <vtkmodules.numpy_interface.vtk_partitioned_array."
-"_builtin_max>`"
+"{py:obj}`_builtin_max "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._builtin_max>`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:210
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:278
 msgid ""
-"{py:obj}`_builtin_sum <vtkmodules.numpy_interface.vtk_partitioned_array."
-"_builtin_sum>`"
+"{py:obj}`_builtin_sum "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._builtin_sum>`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:214
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:282
 msgid ""
-"{py:obj}`_builtin_all <vtkmodules.numpy_interface.vtk_partitioned_array."
-"_builtin_all>`"
+"{py:obj}`_builtin_all "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._builtin_all>`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:218
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:286
 msgid ""
-"{py:obj}`_builtin_any <vtkmodules.numpy_interface.vtk_partitioned_array."
-"_builtin_any>`"
+"{py:obj}`_builtin_any "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._builtin_any>`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:222
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:290
 msgid ""
-"{py:obj}`_INVALID_BOUNDS <vtkmodules.numpy_interface.vtk_partitioned_array."
-"_INVALID_BOUNDS>`"
+"{py:obj}`_INVALID_BOUNDS "
+"<vtkmodules.numpy_interface.vtk_partitioned_array._INVALID_BOUNDS>`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:228
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:296
 msgid "API"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:234
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:244
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:254
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:264
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:274
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:299
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:421
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:431
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:441
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:451
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:461
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:486
 msgid "None"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:284
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:1293
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:471
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:1538
 msgid "Bases: {py:obj}`object`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:289
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:1298
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:476
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:1543
 msgid "Initialization"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:293
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:480
 msgid ""
 "Construct a composite array given a container of arrays, a dataset, name and "
 "association. It is sufficient to define a container of arrays to define a "
@@ -579,140 +788,177 @@ msgid ""
 "dataset."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:302
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:489
 msgid ""
 "Only a weak reference to the dataset is kept, so the composite dataset is "
 "not kept alive by the arrays it hands out."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:310
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:496
+msgid "False"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:507
 msgid "Store a weak reference to the owning composite dataset."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:312
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:509
 msgid ""
 "The reference must stay weak: this is a child-to-parent back reference, and "
 "a strong one would be pinned in vtkPythonUtil's ghost map once this wrapper "
 "is released, leaking the whole dataset."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:318
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:515
 msgid "Return the owning composite dataset (dereferenced from weak ref)."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:326
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:523
 msgid "Populate the per-block arrays from the composite dataset."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:328
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:525
 msgid ""
 "Called once from __init__. The dataset is only held weakly, so the blocks "
 "cannot be resolved lazily the first time they are needed."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:334
-msgid "Returns the number of elements in the array."
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:531
+msgid ""
+"Returns the number of elements in the array. A scalar block, such as a "
+"Python number, is one element. Uses the blocks' shapes, so implicit arrays "
+"don't compute their values."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:341
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:359
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:538
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:556
 msgid "'property(...)'"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:352
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:549
 msgid "Returns the internal container of VTKArrays."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:370
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:567
 msgid ""
 "Setter overwritten to defer indexing to underlying VTKArrays. For the most "
 "part, this will behave like Numpy."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:378
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:575
+msgid "__setitem__() for blocks that are arrays."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:583
+msgid ""
+"Assign through per-block indices, as numpy.nonzero() returns them. The value "
+"broadcasts against the whole selection, as in numpy. If a block can't be "
+"written, it and the blocks written before it are restored."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:591
 msgid ""
 "Getter overwritten to refer indexing to underlying VTKArrays. For the most "
 "part, this will behave like Numpy."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:386
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:599
 msgid ""
 "Returns the chunk index and the local index of the chunk from the global "
 "index"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:394
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:607
 msgid ""
 "Returns a local slice into the chunk for the global_slice, or None if no "
 "overlap. Handles both positive and negative steps."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:402
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:410
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:615
 msgid ""
 "Used to implement numpy-style numerical operations such as __add__, __mul__, "
-"etc."
+"etc. ``reverse`` is for the reflected operators, where the other operand "
+"comes first."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:640
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:619
+msgid ""
+"The result is what one VTK array holding all the tuples would give: an "
+"operand of a different number of dimensions whose length is the number of "
+"tuples goes with the tuples, and anything else broadcasts as in numpy. The "
+"decision uses the shapes of the whole arrays, never of a block, so it "
+"doesn't depend on how the tuples are split."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:623
+msgid ""
+"Used to implement numpy-style numerical operations such as __radd__, "
+"__rmul__, etc."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:869
 msgid ""
 "Used to implement numpy-style unary operations such as __neg__, __abs__, "
 "etc. The ufunc is applied per block so the result stays partitioned."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:682
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:919
+msgid "Per-block indices of the non-zero elements; see numpy.nonzero()."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:927
 msgid "Implements numpy array's as array method."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:690
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:935
 msgid "Return the dtype of the first non-NoneArray block."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:698
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:943
 msgid "Return the number of dimensions."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:706
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:951
 msgid "Return the total number of bytes consumed by all blocks."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:714
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:959
 msgid "Return the transpose of the materialized array."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:722
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:967
 msgid "Return the (min, max) range across all blocks."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:923
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1168
 msgid "Return a tuple representing the shape of the composite array."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:931
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1176
 msgid "Return the total number of elements in the composite array."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:947
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1192
 msgid "Check if the item exists in any of the non-null sub-arrays."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:955
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1200
 msgid "Iterate over all subarrays in the composite array in backward order."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:963
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1208
 msgid "Iterate over all subarrays in the composite array in forward order."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:971
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1216
 msgid "Materialize all blocks into a single numpy ndarray."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:979
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1224
 msgid "Convert the composite array into a single NumPy array."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:987
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1232
 msgid ""
 "Implements Numpy dispatch mechanism. Functions registered in "
 "PARTITIONED_OVERRIDE are captured here and handled block by block. "
@@ -721,22 +967,22 @@ msgid ""
 "doc/stable/user/basics.interoperability.html#the-array-function-protocol"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:995
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1240
 msgid ""
 "Handles Numpy functions calls that takes a fixed number of specific inputs "
 "and outputs."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1012
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1257
 msgid ""
-"util.functions reduces in float64, a fixed type for its MPI path, but numpy."
-"sum() of a float32 array is float32. The dtype comes from calling *func* on "
-"one tuple of *array*'s dtype, so numpy decides it, including how it widens "
-"integers on this platform. Only plain numpy results are converted; a per-"
-"block result along axis 1 is left as it is."
+"util.functions reduces in float64, a fixed type for its MPI path, but "
+"numpy.sum() of a float32 array is float32. The dtype comes from calling "
+"*func* on one tuple of *array*'s dtype, so numpy decides it, including how "
+"it widens integers on this platform. Only plain numpy results are converted; "
+"a per-block result along axis 1 is left as it is."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1089
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1334
 msgid ""
 "Each block contributes its own extreme value and local index; the best one "
 "wins and its index is shifted by the block's offset. Ties keep the first "
@@ -745,41 +991,49 @@ msgid ""
 "caller can defer to numpy for the usual error."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1096
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1341
 msgid ""
 "``scan`` is numpy.cumsum or numpy.cumprod, ``combine`` folds the carry into "
 "a block's result, and ``identity`` seeds the carry."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1136
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1369
+msgid ""
+"Like numpy, returns a tuple with one array of indices per dimension. Each is "
+"a VTKPartitionedArray whose blocks hold the indices local to the "
+"corresponding block of *array*, so ``array[nonzero(array)]`` selects block "
+"by block."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1377
+msgid ""
+"``where(condition, x, y)`` chooses from *x* and *y* block by block and "
+"returns a VTKPartitionedArray. *x* and *y* can be partitioned arrays with "
+"the same blocks, arrays with one entry per tuple of *condition*, or anything "
+"that broadcasts, such as scalars."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1382
 msgid "For example:"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1138
-msgid "algs.where(algs.array([1,2,3]) == 2) (array([1]),)"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1141
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1384
 msgid ""
-"algs.where(algs.array([[1,2,3], [2,1,1]]) == 2) (array([0, 1]), array([1, "
-"0]))"
+"a = mb.point_data[\"a\"]          # two blocks numpy.where(a > "
+"12)             # (VTKPartitionedArray of indices,) a[numpy.where(a > "
+"12)]          # the values above 12, block by block numpy.where(a > 12, a, "
+"0)       # a with the values <= 12 set to 0"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1144
-msgid ""
-"a = array([[1,2,3], [2,1,1]]) indices = algs.where(a > 2) a[indices] "
-"array([3])"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1194
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1201
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1439
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1446
 msgid ""
 "With axis=0 the result has the same shape as the input and stays "
 "partitioned; with axis=None numpy flattens, so a single array is returned, "
 "but it is still filled one block at a time."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1208
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1453
 msgid ""
 "Two partitioned arrays with matching 1-D blocks reduce to a sum of per-block "
 "dot products. A partitioned array of tuples against a plain array reduces to "
@@ -787,7 +1041,7 @@ msgid ""
 "materializes once."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1240
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1485
 msgid ""
 "v VTKArray([[ 1.,  1.,  1.],        [ 1.,  1.,  1.],        [ 1.,  1.,  "
 "1.],        [ 1.,  1.,  1.],        [ 1.,  1.,  1.]]) algs.mag(v) "
@@ -797,22 +1051,22 @@ msgid ""
 "shapes (5,3) (5)"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1240
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1485
 msgid "<stdin>"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1240
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1485
 msgid "<module>"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1253
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1498
 msgid ""
 "The division operator does not know how to map a scalar to a vector due to a "
 "mismatch in dimensions. This can be solved by making the scalar a vector of "
 "1 component (increasing its dimension to 2) as follows:"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1257
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1502
 msgid ""
 "v / np.expand_dims(algs.mag(v), 1) VTKArray([[ 0.57735027,  0.57735027,  "
 "0.57735027],        [ 0.57735027,  0.57735027,  0.57735027],        "
@@ -820,35 +1074,35 @@ msgid ""
 "0.57735027],        [ 0.57735027,  0.57735027,  0.57735027]])"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:1283
+#: ../../../api/python/vtkmodules/vtkmodules.numpy_interface.vtk_partitioned_array.md:1528
 msgid "(1e+299,)"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1298
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1543
 msgid ""
 "Aggregates the ``vtkPoints`` from each non-null leaf of a composite dataset "
 "and exposes a subset of the ``vtkPoints`` API. The ``data`` property returns "
 "a ``VTKPartitionedArray`` wrapping the per-leaf coordinate arrays, so "
-"``composite.points.data`` is numpy-indexable in the same way ``dataset."
-"points.data`` is for non-composite datasets."
+"``composite.points.data`` is numpy-indexable in the same way "
+"``dataset.points.data`` is for non-composite datasets."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1309
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1554
 msgid "Numpy-indexable VTKPartitionedArray of per-leaf data arrays."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1317
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1562
 msgid "Total number of points across all leaves."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1325
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1570
 msgid "Union of per-leaf bounds as ``(xmin, xmax, ymin, ymax, zmin, zmax)``."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1327
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1572
 msgid "Returns VTK's invalid-bounds sentinel when no leaf has points."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1341
+#: ../../../../../Wrapping/Python/vtkmodules/numpy_interface/vtk_partitioned_array.py:1586
 msgid "Iterate over the per-leaf vtkPoints (skipping ``None`` leaves)."
 msgstr ""

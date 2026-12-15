@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-15 13:50+0000\n"
+"POT-Creation-Date: 2026-12-15 04:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -40,7 +40,7 @@ msgid "{py:obj}`select_ports <vtkmodules.util.execution_model.select_ports>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:20
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:82
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:94
 msgid ""
 "Helper class for selecting input and output ports when connecting pipeline "
 "objects with the >> operator. Example uses:"
@@ -51,7 +51,7 @@ msgid "{py:obj}`Pipeline <vtkmodules.util.execution_model.Pipeline>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:24
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:162
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:174
 msgid ""
 "Pipeline objects are created when 2 or more algorithms are connected with "
 "the >> operator. They store the first and last algorithms in the pipeline "
@@ -65,205 +65,285 @@ msgid "{py:obj}`Output <vtkmodules.util.execution_model.Output>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:28
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:274
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:286
 msgid ""
 "Helper object to represent the output of an algorithms as returned by the "
-"update() method. Implements the output property enabling calling update()."
-"output."
+"update() method. Implements the output property enabling calling "
+"update().output."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:32
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:30
+msgid "{py:obj}`InputArrays <vtkmodules.util.execution_model.InputArrays>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:32
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:330
+msgid "The arrays an algorithm reads from its input, by role."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:36
 msgid "Functions"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:38
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:42
 msgid "{py:obj}`_call <vtkmodules.util.execution_model._call>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:40
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:72
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:44
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:84
 msgid ""
 "Set the input of the first filter, update the pipeline and return the output."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:44
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:48
 msgid "Data"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:50
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:54
 msgid "{py:obj}`__all__ <vtkmodules.util.execution_model.__all__>`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:56
-msgid "API"
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:58
+msgid "{py:obj}`_ASSOCIATIONS <vtkmodules.util.execution_model._ASSOCIATIONS>`"
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:62
-msgid "['select_ports', 'Pipeline', 'Output']"
+msgid ""
+"{py:obj}`_POINTS_THEN_CELLS "
+"<vtkmodules.util.execution_model._POINTS_THEN_CELLS>`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:79
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:159
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:271
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:68
+msgid "API"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:74
+msgid "['select_ports', 'Pipeline', 'Output', 'InputArrays']"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:91
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:171
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:283
 msgid "Bases: {py:obj}`object`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:85
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:97
 msgid ""
 "Connect a source to the second input of a filter./home/runner/work/vtk-docs-"
-"l10n/vtk-docs-l10n/out/repo/Wrapping/Python/vtkmodules/util/execution_model."
-"py:85: (INFO/1) Duplicate implicit target name: \"connect a source to the "
-"second input of a filter.\"."
+"l10n/vtk-docs-l10n/out/repo/Wrapping/Python/vtkmodules/util/"
+"execution_model.py:97: (INFO/1) Duplicate implicit target name: \"connect a "
+"source to the second input of a filter.\"."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:86
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:98
 msgid "source >> select_ports(1, filter)"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:87
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:99
 msgid ""
 "Connect the second output of a source to a filter./home/runner/work/vtk-docs-"
-"l10n/vtk-docs-l10n/out/repo/Wrapping/Python/vtkmodules/util/execution_model."
-"py:87: (INFO/1) Duplicate implicit target name: \"connect the second output "
-"of a source to a filter.\"."
+"l10n/vtk-docs-l10n/out/repo/Wrapping/Python/vtkmodules/util/"
+"execution_model.py:99: (INFO/1) Duplicate implicit target name: \"connect "
+"the second output of a source to a filter.\"."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:88
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:100
 msgid "select_ports(source, 1) >> filter"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:89
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:101
 msgid ""
 "Combination of both: Connect source to second/home/runner/work/vtk-docs-l10n/"
-"vtk-docs-l10n/out/repo/Wrapping/Python/vtkmodules/util/execution_model."
-"py:89: (INFO/1) Duplicate implicit target name: \"combination of both: "
-"connect source to second\"."
+"vtk-docs-l10n/out/repo/Wrapping/Python/vtkmodules/util/"
+"execution_model.py:101: (INFO/1) Duplicate implicit target name: "
+"\"combination of both: connect source to second\"."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:90
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:102
 msgid ""
 "input of the filter, then connect the second/home/runner/work/vtk-docs-l10n/"
-"vtk-docs-l10n/out/repo/Wrapping/Python/vtkmodules/util/execution_model."
-"py:90: (INFO/1) Duplicate implicit target name: \"input of the filter, then "
-"connect the second\"."
+"vtk-docs-l10n/out/repo/Wrapping/Python/vtkmodules/util/"
+"execution_model.py:102: (INFO/1) Duplicate implicit target name: \"input of "
+"the filter, then connect the second\"."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:91
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:103
 msgid ""
 "output of that filter to another one./home/runner/work/vtk-docs-l10n/vtk-"
-"docs-l10n/out/repo/Wrapping/Python/vtkmodules/util/execution_model.py:91: "
+"docs-l10n/out/repo/Wrapping/Python/vtkmodules/util/execution_model.py:103: "
 "(INFO/1) Duplicate implicit target name: \"output of that filter to another "
 "one.\"."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:92
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:104
 msgid "source >>> select_ports(1, filter, 1) >> filter2"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:84
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:164
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:276
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:96
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:176
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:288
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:332
 msgid "Initialization"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:88
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:100
 msgid ""
 "This constructor takes 2 or 3 arguments. The possibilities are: "
 "select_ports(input_port, algorithm) select_ports(algorithm, output_port) "
 "select_ports(input_port, algorithm, output_port)"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:95
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:103
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:107
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:115
 msgid "Forwards to underlying algorithm and port."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:111
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:123
 msgid "Returns the output port of the underlying algorithm."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:127
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:139
 msgid ""
 "Execute the algorithm and return the output from the selected output port."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:135
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:147
 msgid "Creates a pipeline between the underlying port and an algorithm."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:143
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:155
 msgid ""
 "Creates a pipeline between the underlying port and an algorithm. This is to "
 "handle sequence >> select_ports where the port can accept multiple "
 "connections."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:151
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:163
 msgid ""
 "Executes the underlying algorithm by passing input data to the selected "
 "input port. Returns a single output or a tuple if there are multiple outputs."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:168
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:180
 msgid ""
 "Create a pipeline object that connects two objects of the following type: "
 "data object, pipeline object, algorithm object."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:174
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:186
 msgid "0"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:184
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:196
 msgid "1"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:194
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:206
 msgid "2"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:204
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:216
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:317
 msgid "3"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:231
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:243
 msgid "Find an algorithm in the pipeline by its object_name."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:233
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:245
 msgid ""
 "Traverses the full pipeline graph from last to first, following all input "
 "ports and all connections per port. Returns the first algorithm whose "
 "``GetObjectName()`` matches *name*."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:237
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:249
 msgid "Raises KeyError if no match is found."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:239
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:251
 msgid "Update the pipeline and return the last algorithm's output."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:247
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:259
 msgid ""
 "Sets the input of the first filter, update the pipeline and returns the "
 "output. A single data object or a tuple of data objects (when there are "
 "multiple outputs) are returned."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:255
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:267
 msgid ""
 "Used to connect two pipeline items. The left side can be a data object, an "
 "algorithm or a pipeline. The right side can be an algorithm or a pipeline."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:263
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:275
 msgid "Creates a pipeline between a sequence input and a pipeline."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:287
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:299
 msgid ""
 "Returns a single data object or a tuple of data objects if there are "
 "multiple outputs."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:307
+msgid "None"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.execution_model.md:327
+msgid "Bases: {py:obj}`collections.abc.MutableMapping`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:332
+msgid ""
+"``algorithm.input_arrays`` is one of these.  A filter declares a role for "
+"each array it reads (``vtkGlyph3D``: \"scale\", \"orientation\", "
+"\"normals\", \"color\"), and the mapping reads and sets them::"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:336
+msgid ""
+"glyph.input_arrays                        # {\"scale\": None, "
+"\"orientation\": \"velocity\", ...}\n"
+"glyph.input_arrays[\"orientation\"] = \"velocity\"\n"
+"glyph.input_arrays[\"orientation\"] = (\"velocity\", \"cells\")\n"
+"del glyph.input_arrays[\"orientation\"]     # back to the role's default\n"
+"glyph.input_arrays = {\"scale\": \"Pres\"}    # set these, reset the rest\n"
+"vtkGlyph3D(input_arrays={\"orientation\": \"velocity\"})\n"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:343
+msgid ""
+"A value is the array's name, or ``(name, association)`` when it was set with "
+"an association other than \"points_then_cells\" (the default, which looks in "
+"the point data and then in the cell data); ``None`` means the role's default "
+"applies, usually an active attribute of the input. ``describe()`` gives each "
+"role's description."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:349
+msgid ""
+"A filter that declares no roles still takes integer keys, the indices "
+"``SetInputArrayToProcess()`` uses: ``filter.input_arrays[0] = \"Temp\"``."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:343
+msgid "The roles this algorithm declares, in order."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:351
+msgid "Each role's description."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:416
+msgid "Every role back to its default."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/execution_model.py:424
+msgid ""
+"Set the roles in *values* and reset the rest (what assigning to "
+"``algorithm.input_arrays`` does)."
 msgstr ""
