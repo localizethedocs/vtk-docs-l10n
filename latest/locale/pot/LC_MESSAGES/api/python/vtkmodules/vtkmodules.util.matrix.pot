@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-12 17:12+0000\n"
+"POT-Creation-Date: 2026-12-15 04:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -42,7 +42,16 @@ msgid ""
 "m[1:3, 1:3]        # 2x2 numpy submatrix\n"
 "len(m)             # 4\n"
 "result = m @ other  # matrix multiply\n"
-"inv = ~m            # invert\n"
+"m @ [1, 2, 3, 1]    # array([...]): matrix times a vector, as in numpy\n"
+"inv = ~m            # invert, as numpy.linalg.inv()\n"
+"m.T                 # transposed copy\n"
+"copy.copy(m)        # copy\n"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/matrix.py:27
+msgid ""
+"``@`` with a list, a tuple or a numpy array works as numpy's ``matmul`` on "
+"the matrix's values and returns a numpy array."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:10
@@ -58,7 +67,7 @@ msgid "{py:obj}`_MatrixMixin <vtkmodules.util.matrix._MatrixMixin>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/matrix.py:20
-#: ../../../../../Wrapping/Python/vtkmodules/util/matrix.py:35
+#: ../../../../../Wrapping/Python/vtkmodules/util/matrix.py:54
 msgid "Shared implementation for vtkMatrix3x3 and vtkMatrix4x4 overrides."
 msgstr ""
 
@@ -71,42 +80,61 @@ msgid "{py:obj}`Matrix4x4 <vtkmodules.util.matrix.Matrix4x4>`"
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:28
+msgid "Functions"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:34
+msgid "{py:obj}`_matmul <vtkmodules.util.matrix._matmul>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/matrix.py:36
+#: ../../../../../Wrapping/Python/vtkmodules/util/matrix.py:46
+msgid ""
+"numpy's matmul of a and b, or NotImplemented if numpy can't multiply them "
+"(non-numeric values)."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:40
 msgid "API"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:37
+#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:56
 msgid "Initialization"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/matrix.py:48
+#: ../../../../../Wrapping/Python/vtkmodules/util/matrix.py:67
 msgid "Populate from nested list/tuple or flat sequence."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/matrix.py:64
+#: ../../../../../Wrapping/Python/vtkmodules/util/matrix.py:83
 msgid "Return (rows, cols) where each is an int or list of ints."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:135
-msgid ""
-"Bases: {py:obj}`vtkmodules.util.matrix._MatrixMixin`, {py:obj}`vtkmodules."
-"vtkCommonMath.vtkMatrix3x3`"
+#: ../../../../../Wrapping/Python/vtkmodules/util/matrix.py:157
+msgid "The transpose, as a new matrix."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:141
+#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:186
+msgid ""
+"Bases: {py:obj}`vtkmodules.util.matrix._MatrixMixin`, {py:obj}"
+"`vtkmodules.vtkCommonMath.vtkMatrix3x3`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:192
 msgid "3"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:151
-#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:178
+#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:202
+#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:229
 msgid "'staticmethod(...)'"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:162
+#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:213
 msgid ""
-"Bases: {py:obj}`vtkmodules.util.matrix._MatrixMixin`, {py:obj}`vtkmodules."
-"vtkCommonMath.vtkMatrix4x4`"
+"Bases: {py:obj}`vtkmodules.util.matrix._MatrixMixin`, {py:obj}"
+"`vtkmodules.vtkCommonMath.vtkMatrix4x4`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:168
+#: ../../../api/python/vtkmodules/vtkmodules.util.matrix.md:219
 msgid "4"
 msgstr ""
