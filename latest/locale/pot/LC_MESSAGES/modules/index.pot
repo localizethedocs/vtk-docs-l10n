@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:43+0000\n"
+"POT-Creation-Date: 2026-12-21 17:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -242,14 +242,14 @@ msgstr ""
 #: ../../../modules/index.md:82 ../../../modules/index.md:106
 #: ../../../modules/index.md:112 ../../../modules/index.md:120
 #: ../../../modules/index.md:121 ../../../modules/index.md:134
-#: ../../../modules/index.md:160 ../../../modules/index.md:185
-#: ../../../modules/index.md:213 ../../../modules/index.md:214
-#: ../../../modules/index.md:216 ../../../modules/index.md:233
-#: ../../../modules/index.md:234 ../../../modules/index.md:235
-#: ../../../modules/index.md:244 ../../../modules/index.md:249
-#: ../../../modules/index.md:251 ../../../modules/index.md:273
-#: ../../../modules/index.md:274 ../../../modules/index.md:289
-#: ../../../modules/index.md:326
+#: ../../../modules/index.md:161 ../../../modules/index.md:186
+#: ../../../modules/index.md:214 ../../../modules/index.md:215
+#: ../../../modules/index.md:217 ../../../modules/index.md:229
+#: ../../../modules/index.md:235 ../../../modules/index.md:236
+#: ../../../modules/index.md:237 ../../../modules/index.md:246
+#: ../../../modules/index.md:251 ../../../modules/index.md:253
+#: ../../../modules/index.md:275 ../../../modules/index.md:276
+#: ../../../modules/index.md:291 ../../../modules/index.md:328
 msgid ""
 "<svg version=\"4.0.0.63c5cb3\" width=\"2.0em\" height=\"2.0em\" class=\"sd-"
 "material-icon sd-material-icon-menu_book\" viewBox=\"0 0 24 24\" aria-"
@@ -495,7 +495,9 @@ msgid "{bdg-primary-line}`VTK::FiltersPython`"
 msgstr ""
 
 #: ../../../modules/index.md:3
-msgid "Provide a python base class for writing VTK algorithms in python."
+msgid ""
+"Provide python base classes for writing VTK algorithms and data objects in "
+"python."
 msgstr ""
 
 #: ../../../modules/index.md:3
@@ -792,6 +794,14 @@ msgstr ""
 
 #: ../../../modules/index.md:3
 msgid "{bdg-primary-line}`VTK::IOGDAL`"
+msgstr ""
+
+#: ../../../modules/index.md:3
+msgid "{bdg-primary-line}`VTK::IOGaussianSplatting`"
+msgstr ""
+
+#: ../../../modules/index.md:3
+msgid "Readers for Gaussian splatting SPZ and SPLAT files."
 msgstr ""
 
 #: ../../../modules/index.md:3
@@ -1194,6 +1204,16 @@ msgstr ""
 
 #: ../../../modules/index.md:3
 msgid "{bdg-primary-line}`VTK::RenderingImage`"
+msgstr ""
+
+#: ../../../modules/index.md:3
+msgid "{bdg-primary-line}`VTK::RenderingImageWebGPU`"
+msgstr ""
+
+#: ../../../modules/index.md:3
+msgid ""
+"[{material-regular}`menu_book;2em`](../modules/vtk-modules/Rendering/"
+"ImageWebGPU/README.md)"
 msgstr ""
 
 #: ../../../modules/index.md:3

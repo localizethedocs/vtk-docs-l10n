@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-12 17:12+0000\n"
+"POT-Creation-Date: 2026-12-21 17:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -75,7 +75,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:20
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:177
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:188
 msgid "Pythonic properties for vtkSelectionNode."
 msgstr ""
 
@@ -84,7 +84,7 @@ msgid "{py:obj}`_SelectionMixin <vtkmodules.util.selection._SelectionMixin>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:24
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:284
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:303
 msgid "Pythonic container and operator interface for vtkSelection."
 msgstr ""
 
@@ -102,12 +102,12 @@ msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:38
 msgid ""
-"{py:obj}`_resolve_content_type <vtkmodules.util.selection."
-"_resolve_content_type>`"
+"{py:obj}`_resolve_content_type "
+"<vtkmodules.util.selection._resolve_content_type>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:40
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:148
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:152
 msgid "Accept string or int, return int content type."
 msgstr ""
 
@@ -117,7 +117,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:44
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:155
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:159
 msgid "Accept string or int, return int field type."
 msgstr ""
 
@@ -126,7 +126,7 @@ msgid "{py:obj}`_set_qualifiers <vtkmodules.util.selection._set_qualifiers>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:48
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:162
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:166
 msgid "Set qualifier properties on a vtkSelectionNode from a dict."
 msgstr ""
 
@@ -135,142 +135,175 @@ msgid "{py:obj}`_to_vtk_array <vtkmodules.util.selection._to_vtk_array>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:52
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:169
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:173
 msgid "Convert a Python sequence or numpy array to a VTK array."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:54
-msgid "{py:obj}`_next_label <vtkmodules.util.selection._next_label>`"
+msgid "{py:obj}`_copy_array <vtkmodules.util.selection._copy_array>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:56
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:269
-msgid "Return the next unused label."
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:180
+msgid "A deep copy of a VTK array, of the same class."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:58
-msgid "{py:obj}`_remap_expr <vtkmodules.util.selection._remap_expr>`"
+msgid "{py:obj}`_next_label <vtkmodules.util.selection._next_label>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:60
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:276
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:288
+msgid "Return the next unused label."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:62
+msgid "{py:obj}`_remap_expr <vtkmodules.util.selection._remap_expr>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:64
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:295
 msgid "Replace node names in an expression simultaneously."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:64
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:68
 msgid "Data"
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:70
-msgid ""
-"{py:obj}`_CONTENT_TYPE_MAP <vtkmodules.util.selection._CONTENT_TYPE_MAP>`"
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:74
 msgid ""
-"{py:obj}`_CONTENT_TYPE_REVERSE <vtkmodules.util.selection."
-"_CONTENT_TYPE_REVERSE>`"
+"{py:obj}`_CONTENT_TYPE_MAP <vtkmodules.util.selection._CONTENT_TYPE_MAP>`"
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:78
-msgid "{py:obj}`_FIELD_TYPE_MAP <vtkmodules.util.selection._FIELD_TYPE_MAP>`"
+msgid ""
+"{py:obj}`_CONTENT_TYPE_REVERSE "
+"<vtkmodules.util.selection._CONTENT_TYPE_REVERSE>`"
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:82
-msgid ""
-"{py:obj}`_FIELD_TYPE_REVERSE <vtkmodules.util.selection._FIELD_TYPE_REVERSE>`"
+msgid "{py:obj}`_FIELD_TYPE_MAP <vtkmodules.util.selection._FIELD_TYPE_MAP>`"
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:86
 msgid ""
+"{py:obj}`_FIELD_TYPE_REVERSE <vtkmodules.util.selection._FIELD_TYPE_REVERSE>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:90
+msgid ""
 "{py:obj}`_INT_QUALIFIER_KEYS <vtkmodules.util.selection._INT_QUALIFIER_KEYS>`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:92
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:96
 msgid "API"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:98
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:108
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:118
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:128
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:138
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:296
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:102
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:112
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:122
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:132
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:142
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:315
 msgid "None"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:184
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:195
 msgid "Content type as a string (e.g. 'INDICES', 'THRESHOLDS')."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:192
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:203
 msgid "Field type as a string (e.g. 'CELL', 'POINT')."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:200
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:211
 msgid "The selection list array."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:248
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:267
 msgid "Distance tolerance for LOCATIONS selections."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:256
-msgid "Data assembly name for BLOCK_SELECTORS selections."
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:275
+msgid "Data assembly name."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:278
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:277
+msgid ""
+"For a BLOCK_SELECTORS node, the assembly its selectors apply to: "
+"``vtkBlockSelector`` takes it from the name of the selection list, so that "
+"is what this reads and sets (on a copy of the list, which may be shared). "
+"For other nodes, the ASSEMBLY_NAME qualifier that goes with the SELECTORS "
+"qualifier."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:297
 msgid ""
 "Uses regex word-boundary matching to avoid partial replacements, and "
 "replaces all names in a single pass to prevent collisions when a new name "
 "equals another old name."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:286
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:305
 msgid "Initialization"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:307
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:327
+msgid "Create and configure a vtkSelectionNode; raises on a bad argument."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:335
 msgid "Create, configure, and append a vtkSelectionNode to this selection."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:309
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:337
 msgid "Returns the assigned node name."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:339
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:343
+msgid "Make this selection one new node, for the from_* helpers."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:345
+msgid ""
+"The node is built first, so a bad argument leaves the selection as it was; "
+"then the old nodes go together with the expression that named them (an "
+"inverted selection's ``!(A)`` would otherwise invert the new node too)."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:375
 msgid "Add a node and return its assigned name."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:347
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:383
 msgid "Remove all nodes."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:355
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:391
 msgid "The boolean expression combining nodes."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:363
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:399
 msgid "List of node names."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:371
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:407
 msgid "Get the expression label for this selection."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:379
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:415
 msgid "Combine two selections with a boolean operator."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:419
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:455
 msgid "Select elements whose array values fall within ranges."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:421
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:457
 msgid "Parameters"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:423
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:459
 msgid ""
 "array_name : str     Name of the data array to threshold on. ranges : tuple "
 "or list of tuples     A single (min, max) pair or a list of (min, max) "
@@ -278,18 +311,18 @@ msgid ""
 "**qualifiers     Optional qualifiers (inverse, composite_index, etc.)."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:427
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:463
 msgid "Select elements with exact array values."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:429
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:465
 msgid ""
 "Parameters/home/runner/work/vtk-docs-l10n/vtk-docs-l10n/out/repo/Wrapping/"
-"Python/vtkmodules/util/selection.py:429: (INFO/1) Duplicate implicit target "
+"Python/vtkmodules/util/selection.py:465: (INFO/1) Duplicate implicit target "
 "name: \"parameters\"."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:431
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:467
 msgid ""
 "array_name : str     Name of the data array to match. values : array-"
 "like     Values to match. field_type : str or int     Field type (default "
@@ -297,84 +330,95 @@ msgid ""
 "**qualifiers     Optional qualifiers."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:435
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:471
 msgid "Select elements near world coordinates."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:437
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:473
 msgid ""
 "Parameters/home/runner/work/vtk-docs-l10n/vtk-docs-l10n/out/repo/Wrapping/"
-"Python/vtkmodules/util/selection.py:437: (INFO/1) Duplicate implicit target "
+"Python/vtkmodules/util/selection.py:473: (INFO/1) Duplicate implicit target "
 "name: \"parameters\"."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:439
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:475
 msgid ""
 "points : array-like     (N, 3) array of world coordinates. field_type : str "
 "or int     Field type (default \"POINT\"). epsilon : float, optional     "
 "Distance tolerance. **qualifiers     Optional qualifiers."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:443
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:479
 msgid "Select elements within a viewing frustum."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:445
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:481
 msgid ""
 "Parameters/home/runner/work/vtk-docs-l10n/vtk-docs-l10n/out/repo/Wrapping/"
-"Python/vtkmodules/util/selection.py:445: (INFO/1) Duplicate implicit target "
+"Python/vtkmodules/util/selection.py:481: (INFO/1) Duplicate implicit target "
 "name: \"parameters\"."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:447
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:483
 msgid ""
 "corners : array-like     (8, 4) array of frustum corners in homogeneous "
 "coordinates,     flattened to 32 values. field_type : str or int     Field "
 "type (default \"CELL\"). **qualifiers     Optional qualifiers."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:451
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:487
 msgid "Select blocks in a composite dataset by flat index."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:453
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:489
+msgid ""
+"The flat (composite) index is the one the dataset's iterator reports. In a "
+"multiblock dataset or a partitioned dataset collection, it counts every node "
+"of the tree in depth-first order, with 0 for the root, so in a multiblock "
+"dataset of datasets, block ``n`` has flat index ``n + 1``, and selecting a "
+"non-leaf node selects everything under it. AMR datasets are the exception: "
+"their iterator numbers only the datasets, from 0, so 0 is the first dataset "
+"rather than the root."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:497
 msgid ""
 "Parameters/home/runner/work/vtk-docs-l10n/vtk-docs-l10n/out/repo/Wrapping/"
-"Python/vtkmodules/util/selection.py:453: (INFO/1) Duplicate implicit target "
+"Python/vtkmodules/util/selection.py:497: (INFO/1) Duplicate implicit target "
 "name: \"parameters\"."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:455
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:499
 msgid ""
-"block_indices : array-like     List or array of block indices. "
+"block_indices : int or 1-D array-like     Flat indices (a single column of "
+"them works too). field_type : str or int     Which elements of the selected "
+"blocks to select (default     ``\"CELL\"``, as in ``vtkSelectionSource``). "
+"It must match the     field type of any selection this one is combined with. "
 "**qualifiers     Optional qualifiers."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:459
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:495
 msgid "Select blocks using selector expressions."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:461
-msgid ""
-"Parameters/home/runner/work/vtk-docs-l10n/vtk-docs-l10n/out/repo/Wrapping/"
-"Python/vtkmodules/util/selection.py:461: (INFO/1) Duplicate implicit target "
-"name: \"parameters\"."
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:463
+#: ../../../../../Wrapping/Python/vtkmodules/util/selection.py:499
 msgid ""
 "selectors : list of str     Selector expression strings. assembly_name : "
-"str, optional     Name of the data assembly to apply selectors to. "
-"**qualifiers     Optional qualifiers."
+"str, optional     Name of the data assembly to apply selectors to, such "
+"as     ``\"Hierarchy\"`` (the default) or ``\"Assembly\"``. field_type : str "
+"or int     Which elements of the selected blocks to select (default     "
+"``\"CELL\"``, as in ``vtkSelectionSource``). It must match the     field "
+"type of any selection this one is combined with. **qualifiers     Optional "
+"qualifiers."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:472
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:508
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.selection._SelectionNodeMixin`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkSelectionNode`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:479
+#: ../../../api/python/vtkmodules/vtkmodules.util.selection.md:515
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.selection._SelectionMixin`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkSelection`"

@@ -1,0 +1,98 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023, VTK Developers
+# This file is distributed under the same license as the VTK package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: VTK latest\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:39+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkMapper.md:1
+msgid "{py:mod}`vtkmodules.util.vtkMapper`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkMapper.py:7
+msgid ""
+"Python base class for WebGPU poly data mappers whose Slang setup is Python "
+"code, as ``vtkAlgorithm.VTKPythonAlgorithmBase`` is for algorithms."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkMapper.md:10
+msgid "Module Contents"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkMapper.md:12
+msgid "Classes"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkMapper.md:18
+msgid ""
+"{py:obj}`VTKPythonMapperBase <vtkmodules.util.vtkMapper.VTKPythonMapperBase>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkMapper.py:20
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkMapper.py:52
+msgid ""
+"A WebGPU poly data mapper that decides in Python how its input is drawn."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkMapper.md:24
+msgid "Functions"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkMapper.md:30
+msgid "{py:obj}`_request_slang <vtkmodules.util.vtkMapper._request_slang>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkMapper.md:36
+msgid "API"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkMapper.md:49
+msgid "Bases: {py:obj}`vtkmodules.vtkRenderingWebGPU.vtkWebGPUPolyDataMapper`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkMapper.py:54
+msgid ""
+"Before each frame binds its Slang resources the mapper brings its input up "
+"to date and calls ``RequestSlang(renderer, actor)`` (it observes the "
+"mapper's ``UpdateShaderEvent``), which sets up the mapper's own Slang "
+"customization (``SetSlangShaderProperty``: module, specializations, buffers, "
+"uniforms) from ``self.GetInput()``. For example::"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkMapper.py:60
+msgid ""
+"class FieldColorMapper(VTKPythonMapperBase):\n"
+"    def __init__(self, **kwargs):\n"
+"        super().__init__(**kwargs)\n"
+"        self.SetSlangShaderProperty(vtkWebGPUShaderProperty())\n"
+"\n"
+"    def RequestSlang(self, renderer, actor):\n"
+"        data = self.GetInput()\n"
+"        ...   # the module and buffers from data\n"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkMapper.py:69
+msgid ""
+"The C++ object is a plain ``vtkWebGPUPolyDataMapper``: the state "
+"``RequestSlang`` leaves is what a renderer without Python draws."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkMapper.md:54
+msgid "Initialization"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkMapper.py:65
+msgid ""
+"Overridden by subclasses: set up the Slang customization from the input."
+msgstr ""

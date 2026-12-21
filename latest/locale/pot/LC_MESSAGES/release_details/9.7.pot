@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:43+0000\n"
+"POT-Creation-Date: 2026-12-21 17:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1527,451 +1527,646 @@ msgid ""
 msgstr ""
 
 #: ../../../../release/_9.7-stripped.md:706
-msgid "Closed Issues (111 total)"
+msgid "v9.7.3"
 msgstr ""
 
 #: ../../../../release/_9.7-stripped.md:708
-msgid "*Listed in reverse chronological order (most recently closed first)*"
+msgid "**vtkCellQuality handles input without cells**"
 msgstr ""
 
 #: ../../../../release/_9.7-stripped.md:710
+msgid ""
+"`vtkCellQuality` gives an empty `CellQuality` array for a `vtkPolyData` or   "
+"`vtkUnstructuredGrid` without cells, instead of crashing. This also fixes   "
+"`vtkmodules.util.functions.area()` and the other cell quality functions on   "
+"empty datasets."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:715
+msgid "**Fix crash on macOS when uploading buffers larger than 2 GB**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:717
+msgid ""
+"Rendering a polydata whose vertex or index buffer is larger than 2^31 bytes "
+"no   longer crashes on macOS. Apple's OpenGL driver crashes when a single   "
+"`glBufferSubData` call transfers more than 2^31 bytes, so "
+"vtkOpenGLBufferObject   now uploads large buffers in chunks on Apple "
+"platforms."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:722
+msgid ""
+"**Dual depth peeling preserves translucent layers over opaque geometry**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:724
+msgid ""
+"`vtkDualDepthPeelingPass` now composites all visible translucent layers "
+"when   opaque geometry fills the view behind them. Previously, peeling could "
+"stop   after the frontmost layer, causing missing surfaces and flickering as "
+"the   camera moved. The initial translucent depth range now excludes opaque "
+"depths,   while volume rendering continues to use the opaque depth to clip "
+"its rays."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:730
+msgid "**Fix an initialization issue in flying edge filters**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:732
+msgid ""
+"Fix an issue in flying edge filter where an array would be left "
+"uninitialized,   causing potential crashes. The filters concerned are:"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:734
+msgid "vtkDiscreteFlyingEdgesClipper2D"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:735
+msgid "vtkDiscreteFlyingEdges2D"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:736
+msgid "vtkFlyingEdgesPlaneCutter"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:737
+msgid "vtkFlyingEdges2D"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:739
+msgid "**vtkImplicitPolyDataDistance no longer reads uninitialized values**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:741
+msgid ""
+"`vtkImplicitPolyDataDistance` now returns `NoValue` when no closest cell "
+"is   found, as for a surface that holds only degenerate triangles. "
+"Previously it   used an unset closest point and returned NaN."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:745
+msgid "**Events call each observer at most once**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:747
+msgid ""
+"Since VTK 9.6, an event could call an observer twice, or even endlessly, if "
+"a   callback removed an observer of the same object. This is now fixed."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:750
+msgid "**vtkSocket: Stop receiving after a failed recv() on POSIX**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:752
+msgid ""
+"`vtkSocket::Receive` now reports an error and returns 0 when `recv()` "
+"fails   on Linux and macOS, as it already did on Windows. It used to add the "
+"-1 to   its byte count, so a later successful `recv()`, for example after a "
+"receive   timeout, wrote before the caller's buffer. A connection reset is "
+"logged as a   trace instead of an error."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:758
+msgid "**Fix vtkTriangleFilter on meshes that are already triangulated**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:760
+msgid ""
+"`vtkTriangleFilter` now honours `PassLines` when the polygons of its input "
+"are all triangles, and keeps the cell   data with the cells it belongs to "
+"when the input holds vertices, lines and polygons together. Previously, such "
+"an   input kept its lines with `PassLinesOff()`, a polyline was not split "
+"into lines, and the cell data of the output was   shifted and partly "
+"uninitialized."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:765
+msgid ""
+"`vtkImplicitPolyDataDistance`, and with it `vtkDistancePolyDataFilter`, "
+"relies on this filter to evaluate triangles   only. On a surface with "
+"triangles that have two coincident vertices, which merging the points turns "
+"into lines, they   no longer read past the end of a line and crash."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:769
+msgid "**Fix hole in vtkPolyDataPlaneClipper Cap**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:771
+msgid "Add missing triangle in vtkPolyDataPlaneClipper generated Cap"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:773
+msgid "**Readers notice changes to their array selections**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:775
+msgid ""
+"Some readers did not re-execute when the user changed which arrays to "
+"load.   `vtkAVSucdReader`, `vtkMFIXReader` and `vtkH5PartReader`   changed "
+"their selections in `Set...ArrayStatus()` without marking themselves   "
+"modified, so changing which arrays to load after an update read nothing "
+"new;   `vtkNetCDFUGRIDReader` and `vtkOpenVDBReader` ignored changes made "
+"through   their selection objects, including the Python mapping   "
+"(`selection[\"Temp\"] = False`). These readers now observe their   "
+"`vtkDataArraySelection`s and are modified by any change to them, as   "
+"`vtkXMLReader` and many other readers already were."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:785
+msgid "**Off-axis projection respects the requested depth range**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:787
+msgid ""
+"`vtkCamera` off-axis projection (`UseOffAxisProjection`) now respects the "
+"depth   range passed to `GetProjectionTransformMatrix()` and applies the "
+"camera's   `UserTransform`, as the normal perspective and parallel "
+"projections already did.   Due to a bug, it previously always produced "
+"OpenGL's [-1, 1] depth range."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:792
+msgid ""
+"After this fix, the WebGPU backend no longer clips geometry close to the "
+"near   plane, and world/display conversions with an off-axis camera now "
+"return correct   depths."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:796
+msgid "**Skip unused FXAA benchmark timer queries by default**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:798
+msgid ""
+"`vtkOpenGLFXAAFilter` now allocates and executes its internal OpenGL   "
+"benchmark timer queries only when `FXAA_BENCHMARK` is defined. Previously,   "
+"every FXAA render frame allocated and polled timestamp queries whose "
+"results   were discarded in normal builds, which could trigger NVIDIA OpenGL "
+"driver   heap corruption in multi-window threaded Qt Quick applications."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:804
+msgid "**vtkXArrayCFReader loads only the time step it reads**"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:806
+msgid ""
+"`vtkXArrayCFReader` now loads one time step at a time in every case, reads   "
+"the right step on time axes that start before 1970, and reports no time   "
+"steps for a dataset without time."
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:810
+msgid "Closed Issues (111 total)"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:812
+msgid "*Listed in reverse chronological order (most recently closed first)*"
+msgstr ""
+
+#: ../../../../release/_9.7-stripped.md:814
 msgid ""
 "[#20059](https://gitlab.kitware.com/vtk/vtk/-/issues/20059) "
 "vtkXMLPHyperTreeGridWriter/Reader do not work at all (2026-06-25)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:711
+#: ../../../../release/_9.7-stripped.md:815
 msgid ""
 "[#20091](https://gitlab.kitware.com/vtk/vtk/-/issues/20091) VTK 9.6 build "
 "error C4996 in vtkUnstructuredGrid.h with MSVC 18.7.8 (GetCellTypes "
 "deprecation conflict) (2026-06-24)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:712
+#: ../../../../release/_9.7-stripped.md:816
 msgid ""
 "[#20089](https://gitlab.kitware.com/vtk/vtk/-/issues/20089) "
 "vtkImageTransform.cxx triggers divide by zero when floating point exceptions "
 "are on (2026-06-24)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:713
+#: ../../../../release/_9.7-stripped.md:817
 msgid ""
 "[#20062](https://gitlab.kitware.com/vtk/vtk/-/issues/20062) Volume rendering "
 "fails with shading and non-default lighting in WASM build (2026-06-22)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:714
+#: ../../../../release/_9.7-stripped.md:818
 msgid ""
 "[#17013](https://gitlab.kitware.com/vtk/vtk/-/issues/17013) "
 "vtkBandedPolyDataContour hangs with NaN data (2026-06-22)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:715
+#: ../../../../release/_9.7-stripped.md:819
 msgid ""
 "[#20087](https://gitlab.kitware.com/vtk/vtk/-/issues/20087) "
 "vtkObjectBase::Register unresolved (2026-06-22)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:716
+#: ../../../../release/_9.7-stripped.md:820
 msgid ""
 "[#20085](https://gitlab.kitware.com/vtk/vtk/-/issues/20085) "
 "`vtkMarshalContext::GetId` is O(n) and sits in nested hot loops (2026-06-20)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:717
+#: ../../../../release/_9.7-stripped.md:821
 msgid ""
 "[#20074](https://gitlab.kitware.com/vtk/vtk/-/issues/20074) Latest nightly "
 "Python wheel can't be installed by pip (2026-06-19)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:718
+#: ../../../../release/_9.7-stripped.md:822
 msgid ""
 "[#20018](https://gitlab.kitware.com/vtk/vtk/-/issues/20018) vtkBuffer "
 "persists after array deletion with new NumPy interface (2026-06-18)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:719
+#: ../../../../release/_9.7-stripped.md:823
 msgid ""
 "[#16924](https://gitlab.kitware.com/vtk/vtk/-/issues/16924) Improve "
 "Documentation for vtkXMLP*Writers (2026-06-18)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:720
+#: ../../../../release/_9.7-stripped.md:824
 msgid ""
 "[#17083](https://gitlab.kitware.com/vtk/vtk/-/issues/17083) reference "
 "counting bug in vtkTransform or vtkAbstractTransform (2026-06-17)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:721
+#: ../../../../release/_9.7-stripped.md:825
 msgid ""
 "[#20043](https://gitlab.kitware.com/vtk/vtk/-/issues/20043) [regression] "
 "RuntimeWarning and NumPy ValueError generated for previously valid code "
 "(2026-06-17)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:722
+#: ../../../../release/_9.7-stripped.md:826
 msgid ""
 "[#19912](https://gitlab.kitware.com/vtk/vtk/-/issues/19912) "
 "vtkGridAxesActor3D: No Maximum Limit on Automatic Ticks/Labels Leads to "
 "Rendering Freeze at Close Zoom (2026-06-16)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:723
+#: ../../../../release/_9.7-stripped.md:827
 msgid ""
 "[#20025](https://gitlab.kitware.com/vtk/vtk/-/issues/20025) segfault when "
 "closing X11 webgpu window (2026-06-16)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:724
+#: ../../../../release/_9.7-stripped.md:828
 msgid ""
 "[#19980](https://gitlab.kitware.com/vtk/vtk/-/issues/19980) vtk_to_numpy "
 "cannot get buffer from vtkDataArray in latest dev wheels (2026-06-15)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:725
+#: ../../../../release/_9.7-stripped.md:829
 msgid ""
 "[#19390](https://gitlab.kitware.com/vtk/vtk/-/issues/19390) vtkExtractVOI "
 "incorrectly handles sample rate (2026-06-12)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:726
+#: ../../../../release/_9.7-stripped.md:830
 msgid ""
 "[#20066](https://gitlab.kitware.com/vtk/vtk/-/issues/20066) Unguarded "
 "MPI_comm_free causes abort at shutdown. (2026-06-12)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:727
+#: ../../../../release/_9.7-stripped.md:831
 msgid ""
 "[#17506](https://gitlab.kitware.com/vtk/vtk/-/issues/17506) Restore support "
 "for CastXML-based wrappers (2026-06-11)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:728
+#: ../../../../release/_9.7-stripped.md:832
 msgid ""
 "[#20075](https://gitlab.kitware.com/vtk/vtk/-/issues/20075) Staging of "
 "vtk_module_wrap_python not possible because MODULE_DESTINATION set BUILD and "
 "INSTALL location (2026-06-10)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:729
+#: ../../../../release/_9.7-stripped.md:833
 msgid ""
 "[#20058](https://gitlab.kitware.com/vtk/vtk/-/issues/20058) "
 "vtkRandomHyperTreeGridSource is not consistent in serial & parallel "
 "(2026-06-10)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:730
+#: ../../../../release/_9.7-stripped.md:834
 msgid ""
 "[#20070](https://gitlab.kitware.com/vtk/vtk/-/issues/20070) ParaView 6.1.1 "
 "render window completely broken on macOS 26 (Tahoe) — NSOpenGLContext/"
 "NSOpenGLView (2026-06-09)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:731
+#: ../../../../release/_9.7-stripped.md:835
 msgid ""
 "[#20013](https://gitlab.kitware.com/vtk/vtk/-/issues/20013) VTK source must "
 "be in a path that does not contains spaces (2026-06-08)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:732
+#: ../../../../release/_9.7-stripped.md:836
 msgid ""
 "[#20068](https://gitlab.kitware.com/vtk/vtk/-/issues/20068) vtkHDFReader: "
 "read XCoordinates properly (2026-06-08)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:733
+#: ../../../../release/_9.7-stripped.md:837
 msgid ""
 "[#20022](https://gitlab.kitware.com/vtk/vtk/-/issues/20022) ANARI volume "
 "renderer test failures (2026-06-05)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:734
+#: ../../../../release/_9.7-stripped.md:838
 msgid ""
 "[#20023](https://gitlab.kitware.com/vtk/vtk/-/issues/20023) ANARI "
 "perspective parallel test failure (2026-06-05)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:735
+#: ../../../../release/_9.7-stripped.md:839
 msgid ""
 "[#18842](https://gitlab.kitware.com/vtk/vtk/-/issues/18842) "
 "`vtkStaticCellLocator::BuildLocatorInternal` data race found by TSan "
 "(2026-06-04)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:736
+#: ../../../../release/_9.7-stripped.md:840
 msgid ""
 "[#17082](https://gitlab.kitware.com/vtk/vtk/-/issues/17082) vtkSSAAPass "
 "breaks the use of stencil buffer (2026-06-04)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:737
+#: ../../../../release/_9.7-stripped.md:841
 msgid ""
 "[#19171](https://gitlab.kitware.com/vtk/vtk/-/issues/19171) vtkSurfaceNets3D "
 "crashes when DataCaching is OFF (2026-05-27)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:738
+#: ../../../../release/_9.7-stripped.md:842
 msgid ""
 "[#20049](https://gitlab.kitware.com/vtk/vtk/-/issues/20049) TSan: "
 "vtkSurfaceNets ClassifyXXXEdges read/write races (2026-05-27)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:739
+#: ../../../../release/_9.7-stripped.md:843
 msgid ""
 "[#18537](https://gitlab.kitware.com/vtk/vtk/-/issues/18537) AddressSanitizer "
 "builds failing on macos (2026-05-26)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:740
+#: ../../../../release/_9.7-stripped.md:844
 msgid ""
 "[#17751](https://gitlab.kitware.com/vtk/vtk/-/issues/17751) "
 "vtkScalarBarActor::DrawTickLabelsOn() does not work. (2026-05-22)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:741
+#: ../../../../release/_9.7-stripped.md:845
 msgid ""
 "[#20057](https://gitlab.kitware.com/vtk/vtk/-/issues/20057) TSan: "
 "`vtkCellQuality::PolygonArea` has read/write race (2026-05-21)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:742
+#: ../../../../release/_9.7-stripped.md:846
 msgid ""
 "[#19593](https://gitlab.kitware.com/vtk/vtk/-/issues/19593) ci does not skip "
 "documentation changes (2026-05-21)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:743
+#: ../../../../release/_9.7-stripped.md:847
 msgid ""
 "[#20053](https://gitlab.kitware.com/vtk/vtk/-/issues/20053) "
 "vtkConvertToMultiBlockDataSet  unexpected empty output (2026-05-21)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:744
+#: ../../../../release/_9.7-stripped.md:848
 msgid ""
 "[#20044](https://gitlab.kitware.com/vtk/vtk/-/issues/20044) vtkimageExport "
 "crashes for large data sets (2026-05-21)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:745
+#: ../../../../release/_9.7-stripped.md:849
 msgid ""
 "[#20046](https://gitlab.kitware.com/vtk/vtk/-/issues/20046) Release v9.6.2 "
 "(2026-05-20)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:746
+#: ../../../../release/_9.7-stripped.md:850
 msgid ""
 "[#19665](https://gitlab.kitware.com/vtk/vtk/-/issues/19665) Improvements to "
 "the FLUENTCFF to parse Fluent results. (2026-05-20)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:747
+#: ../../../../release/_9.7-stripped.md:851
 msgid ""
 "[#20054](https://gitlab.kitware.com/vtk/vtk/-/issues/20054) [regression] "
 "vtkOBBTree no longer finds intersection (2026-05-19)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:748
+#: ../../../../release/_9.7-stripped.md:852
 msgid ""
 "[#18031](https://gitlab.kitware.com/vtk/vtk/-/issues/18031) "
 "vtkOBBTree.IntersectWithLine not finding intersection cell when it should "
 "(2026-05-19)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:749
+#: ../../../../release/_9.7-stripped.md:853
 msgid ""
 "[#19815](https://gitlab.kitware.com/vtk/vtk/-/issues/19815) wheels: remove "
 "wheels for Python 3.9 (2026-05-18)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:750
+#: ../../../../release/_9.7-stripped.md:854
 msgid ""
 "[#19650](https://gitlab.kitware.com/vtk/vtk/-/issues/19650) "
 "vtkGroupDataSetsFilter to generate vtkDataAssembly for "
 "PartitionedDataSetCollection output types (2026-05-18)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:751
+#: ../../../../release/_9.7-stripped.md:855
 msgid ""
 "[#17667](https://gitlab.kitware.com/vtk/vtk/-/issues/17667) conda package "
 "for linux-64 vtk-8.2.0 py37 contains invalid INTERFACE_LINK_LIBRARIES for "
 "vtkRenderingOpenGL2 module (2026-05-15)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:752
+#: ../../../../release/_9.7-stripped.md:856
 msgid ""
 "[#17486](https://gitlab.kitware.com/vtk/vtk/-/issues/17486) VTK failed to "
 "run 711 tests due to Exception: SegFault with release configuration and "
 "debug configuration. (2026-05-14)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:753
+#: ../../../../release/_9.7-stripped.md:857
 msgid ""
 "[#20008](https://gitlab.kitware.com/vtk/vtk/-/issues/20008) Issue with "
 "rendering 16-bit volume data (Int16/Uint16) (2026-05-14)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:754
+#: ../../../../release/_9.7-stripped.md:858
 msgid ""
 "[#20009](https://gitlab.kitware.com/vtk/vtk/-/issues/20009) Issue with "
 "volume rendering using VTK WASM compiled using vtk wasm sdk docker "
 "(2026-05-14)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:755
+#: ../../../../release/_9.7-stripped.md:859
 msgid ""
 "[#18555](https://gitlab.kitware.com/vtk/vtk/-/issues/18555) "
 "TestEvenlySpacedStreamlines2D is flaky with STDThread (2026-05-14)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:756
+#: ../../../../release/_9.7-stripped.md:860
 msgid ""
 "[#16941](https://gitlab.kitware.com/vtk/vtk/-/issues/16941) Java class "
 "vtkScalarBarWidget does not have GetScalarBarActor() in 7.1 version "
 "(2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:757
+#: ../../../../release/_9.7-stripped.md:861
 msgid ""
 "[#18204](https://gitlab.kitware.com/vtk/vtk/-/issues/18204) ParaView fails "
 "to load ASCII file with nans (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:758
+#: ../../../../release/_9.7-stripped.md:862
 msgid ""
 "[#17426](https://gitlab.kitware.com/vtk/vtk/-/issues/17426) Missing cast in "
 "dataset_adapter.UnstructuredGrid.SetCells (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:759
+#: ../../../../release/_9.7-stripped.md:863
 msgid ""
 "[#18201](https://gitlab.kitware.com/vtk/vtk/-/issues/18201) "
 "vtkSMPMergePoints::Merge is not thread-safe (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:760
+#: ../../../../release/_9.7-stripped.md:864
 msgid ""
 "[#17882](https://gitlab.kitware.com/vtk/vtk/-/issues/17882) Out-of-memory "
 "when rendering large wavefront obj in ParaView(> 5.4.1) (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:761
+#: ../../../../release/_9.7-stripped.md:865
 msgid ""
 "[#17368](https://gitlab.kitware.com/vtk/vtk/-/issues/17368) 2D FLASH AMR "
 "data (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:762
+#: ../../../../release/_9.7-stripped.md:866
 msgid ""
 "[#17185](https://gitlab.kitware.com/vtk/vtk/-/issues/17185) ospray "
 "unstructured volume render limited to tets and float and point aligned "
 "arrays (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:763
+#: ../../../../release/_9.7-stripped.md:867
 msgid ""
 "[#17974](https://gitlab.kitware.com/vtk/vtk/-/issues/17974) Compiling VTK "
 "9.0.1 with Intel 2020 (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:764
+#: ../../../../release/_9.7-stripped.md:868
 msgid ""
 "[#17971](https://gitlab.kitware.com/vtk/vtk/-/issues/17971) vtk-8.2.0 fails "
 "to compile with gcc-10x (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:765
+#: ../../../../release/_9.7-stripped.md:869
 msgid ""
 "[#17947](https://gitlab.kitware.com/vtk/vtk/-/issues/17947) vtkPlaneCutter "
 "segfault when slicing a dataset containing GlobalIds and PedigreeIds "
 "(2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:766
+#: ../../../../release/_9.7-stripped.md:870
 msgid ""
 "[#17931](https://gitlab.kitware.com/vtk/vtk/-/issues/17931) "
 "vtkUnstructuredGrid::DeepCopy with faces (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:767
+#: ../../../../release/_9.7-stripped.md:871
 msgid ""
 "[#17043](https://gitlab.kitware.com/vtk/vtk/-/issues/17043) VTK / Python/ "
 "Anaconda -- wiki example shows bug in volume render? (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:768
+#: ../../../../release/_9.7-stripped.md:872
 msgid ""
 "[#17690](https://gitlab.kitware.com/vtk/vtk/-/issues/17690) SIGSEGV on "
 "vtkCompositeDataProbeFilter() with PassPartialArraysOn() (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:769
+#: ../../../../release/_9.7-stripped.md:873
 msgid ""
 "[#16962](https://gitlab.kitware.com/vtk/vtk/-/issues/16962) Remote module: "
 "Poisson Reconstruction (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:770
+#: ../../../../release/_9.7-stripped.md:874
 msgid ""
 "[#17646](https://gitlab.kitware.com/vtk/vtk/-/issues/17646) Request to add "
 "the location of classes in the documentation. (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:771
+#: ../../../../release/_9.7-stripped.md:875
 msgid ""
 "[#17645](https://gitlab.kitware.com/vtk/vtk/-/issues/17645) vtkDecimattePro "
 "fails with a specific dataset. (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:772
+#: ../../../../release/_9.7-stripped.md:876
 msgid ""
 "[#16960](https://gitlab.kitware.com/vtk/vtk/-/issues/16960) Crash of "
 "qtgraphicsview example on macOS (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:773
+#: ../../../../release/_9.7-stripped.md:877
 msgid ""
 "[#17640](https://gitlab.kitware.com/vtk/vtk/-/issues/17640) vtkXML_reader: "
 "Segmentation fault by same DataArray names (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:774
+#: ../../../../release/_9.7-stripped.md:878
 msgid ""
 "[#17641](https://gitlab.kitware.com/vtk/vtk/-/issues/17641) VTK 8.2.0 fails "
 "to build with PGI pgc++ 19.3 (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:775
+#: ../../../../release/_9.7-stripped.md:879
 msgid ""
 "[#16122](https://gitlab.kitware.com/vtk/vtk/-/issues/16122) Fix for freeze "
 "with Java JOGL interaction (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:776
+#: ../../../../release/_9.7-stripped.md:880
 msgid ""
 "[#17629](https://gitlab.kitware.com/vtk/vtk/-/issues/17629) "
 "vtkPointLocator.FindClosestPointWithinRadius causes access violation when "
 "using incremental point insertion (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:777
+#: ../../../../release/_9.7-stripped.md:881
 msgid ""
 "[#15799](https://gitlab.kitware.com/vtk/vtk/-/issues/15799) regression: "
 "OpenGL2 backend broke support for LineStipple (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:778
+#: ../../../../release/_9.7-stripped.md:882
 msgid ""
 "[#17958](https://gitlab.kitware.com/vtk/vtk/-/issues/17958) VTK 9 Python "
 "observer fired on ErrorEvent not muting VTK raw output (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:779
+#: ../../../../release/_9.7-stripped.md:883
 msgid ""
 "[#17307](https://gitlab.kitware.com/vtk/vtk/-/issues/17307) Convert cells to "
 "higher-order versions automatically? (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:780
+#: ../../../../release/_9.7-stripped.md:884
 msgid ""
 "[#17582](https://gitlab.kitware.com/vtk/vtk/-/issues/17582) VTK failed to "
 "run 2 tests VTK::FiltersAMRCxx-TestAMRSliceFilterCellData and "
@@ -1979,247 +2174,247 @@ msgid ""
 "and debug configuration with MSVC on windows (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:781
+#: ../../../../release/_9.7-stripped.md:885
 msgid ""
 "[#17594](https://gitlab.kitware.com/vtk/vtk/-/issues/17594) IO/Legacy/"
 "vtkDataReader.cxx: int vtkDataReader::ReadString(char result[256]) does not "
 "compile in C++20 (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:782
+#: ../../../../release/_9.7-stripped.md:886
 msgid ""
 "[#17599](https://gitlab.kitware.com/vtk/vtk/-/issues/17599) "
 "vtkFunctionParser is 18 years old and written in C language, highly "
 "unoptimized. (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:783
+#: ../../../../release/_9.7-stripped.md:887
 msgid ""
 "[#17543](https://gitlab.kitware.com/vtk/vtk/-/issues/17543) Voronoi Cells in "
 "vtk format (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:784
+#: ../../../../release/_9.7-stripped.md:888
 msgid ""
 "[#17286](https://gitlab.kitware.com/vtk/vtk/-/issues/17286) "
 "vtkHyperTreeContour produces empty output (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:785
+#: ../../../../release/_9.7-stripped.md:889
 msgid ""
 "[#17161](https://gitlab.kitware.com/vtk/vtk/-/issues/17161) ExodusReader "
 "only reads float data (not double) (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:786
+#: ../../../../release/_9.7-stripped.md:890
 msgid ""
 "[#19636](https://gitlab.kitware.com/vtk/vtk/-/issues/19636) Serialization "
 "errors in RenderingCoreCxx (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:787
+#: ../../../../release/_9.7-stripped.md:891
 msgid ""
 "[#17120](https://gitlab.kitware.com/vtk/vtk/-/issues/17120) Simplify the VTK-"
 "m and VTK SMP build options (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:788
+#: ../../../../release/_9.7-stripped.md:892
 msgid ""
 "[#17089](https://gitlab.kitware.com/vtk/vtk/-/issues/17089) VTK Exodus "
 "Reader (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:789
+#: ../../../../release/_9.7-stripped.md:893
 msgid ""
 "[#17039](https://gitlab.kitware.com/vtk/vtk/-/issues/17039) XDMF2Writer: "
 "Source and Target Spaces specify different sizes for path: /Block_0_t000000/"
 "Topology (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:790
+#: ../../../../release/_9.7-stripped.md:894
 msgid ""
 "[#17338](https://gitlab.kitware.com/vtk/vtk/-/issues/17338) VTK  +  PyQt5 +  "
 "VirtualGL not working (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:791
+#: ../../../../release/_9.7-stripped.md:895
 msgid ""
 "[#17037](https://gitlab.kitware.com/vtk/vtk/-/issues/17037) XDMF2 writes "
 "data with insufficient precision (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:792
+#: ../../../../release/_9.7-stripped.md:896
 msgid ""
 "[#17033](https://gitlab.kitware.com/vtk/vtk/-/issues/17033) VTK Legacy file "
 "format readers don't handle sizeof(long) correctly (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:793
+#: ../../../../release/_9.7-stripped.md:897
 msgid ""
 "[#19996](https://gitlab.kitware.com/vtk/vtk/-/issues/19996) Unhashable "
 "regression in trame-vtk (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:794
+#: ../../../../release/_9.7-stripped.md:898
 msgid ""
 "[#16948](https://gitlab.kitware.com/vtk/vtk/-/issues/16948) Building VTK "
 "with osmesa offscreen support on windows. (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:795
+#: ../../../../release/_9.7-stripped.md:899
 msgid ""
 "[#16934](https://gitlab.kitware.com/vtk/vtk/-/issues/16934) Python 3 "
 "exception in test vtkParallelMPI4PyPython-TestParallelNumpy (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:796
+#: ../../../../release/_9.7-stripped.md:900
 msgid ""
 "[#16903](https://gitlab.kitware.com/vtk/vtk/-/issues/16903) Segmentation "
 "fault in vtkXYZMolReader2::RequestInformation() with XMOL file with no time "
 "steps (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:797
+#: ../../../../release/_9.7-stripped.md:901
 msgid ""
 "[#17988](https://gitlab.kitware.com/vtk/vtk/-/issues/17988) Cannot run "
 "WebAssembly examples with rendering (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:798
+#: ../../../../release/_9.7-stripped.md:902
 msgid ""
 "[#19949](https://gitlab.kitware.com/vtk/vtk/-/issues/19949) wasm: enabling "
 "serialization leads to very large wasm binaries (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:799
+#: ../../../../release/_9.7-stripped.md:903
 msgid ""
 "[#15841](https://gitlab.kitware.com/vtk/vtk/-/issues/15841) vtkCutter not "
 "cutting vtkPolyhedron cells correctly (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:800
+#: ../../../../release/_9.7-stripped.md:904
 msgid ""
 "[#16915](https://gitlab.kitware.com/vtk/vtk/-/issues/16915) VTK 6.3.0: bar "
 "plot with big number (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:801
+#: ../../../../release/_9.7-stripped.md:905
 msgid ""
 "[#16789](https://gitlab.kitware.com/vtk/vtk/-/issues/16789) "
 "vtkGradientFilter doesn't work with quadratic triangles (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:802
+#: ../../../../release/_9.7-stripped.md:906
 msgid ""
 "[#15435](https://gitlab.kitware.com/vtk/vtk/-/issues/15435) Crash related to "
 "vtkRenderWindow::SetOffScreenRendering (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:803
+#: ../../../../release/_9.7-stripped.md:907
 msgid ""
 "[#19014](https://gitlab.kitware.com/vtk/vtk/-/issues/19014) "
 "vtkScalarBarActor: in vertical mode, add option to rotate title so it is "
 "aligned vertically (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:804
+#: ../../../../release/_9.7-stripped.md:908
 msgid ""
 "[#18316](https://gitlab.kitware.com/vtk/vtk/-/issues/18316) AMReX Grid "
 "Reader: enable reading of integer fab files (2026-05-13)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:805
+#: ../../../../release/_9.7-stripped.md:909
 msgid ""
 "[#20006](https://gitlab.kitware.com/vtk/vtk/-/issues/20006) Issue with "
 "Volume Rendering using 16-bit arrays (Int16/Uint16) in VTK-Wasm (2026-03-29)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:806
+#: ../../../../release/_9.7-stripped.md:910
 msgid ""
 "[#19925](https://gitlab.kitware.com/vtk/vtk/-/issues/19925) undeclared "
 "malloc/free in fmt header with clang 21+ (2026-02-02)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:807
+#: ../../../../release/_9.7-stripped.md:911
 msgid ""
 "[#19767](https://gitlab.kitware.com/vtk/vtk/-/issues/19767) Update fmt to "
 "include upstream fmtlib/fmt/pull/4477 fix (2026-02-02)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:808
+#: ../../../../release/_9.7-stripped.md:912
 msgid ""
 "[#19779](https://gitlab.kitware.com/vtk/vtk/-/issues/19779) Release 9.5.2 "
 "(2025-09-24)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:809
+#: ../../../../release/_9.7-stripped.md:913
 msgid ""
 "[#19580](https://gitlab.kitware.com/vtk/vtk/-/issues/19580) Wide lines are "
 "not rendered properly with GLES backend (2025-08-04)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:810
+#: ../../../../release/_9.7-stripped.md:914
 msgid ""
 "[#19675](https://gitlab.kitware.com/vtk/vtk/-/issues/19675) Enable JSPI for "
 "webgpu support in wasm (2025-06-16)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:811
+#: ../../../../release/_9.7-stripped.md:915
 msgid ""
 "[#19617](https://gitlab.kitware.com/vtk/vtk/-/issues/19617) wasm64: re-"
 "enable serialization package (2025-05-14)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:812
+#: ../../../../release/_9.7-stripped.md:916
 msgid ""
 "[#19529](https://gitlab.kitware.com/vtk/vtk/-/issues/19529) serialization of "
 "wasm render window shows warning about SetCoverable (2024-12-03)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:813
+#: ../../../../release/_9.7-stripped.md:917
 msgid ""
 "[#19356](https://gitlab.kitware.com/vtk/vtk/-/issues/19356) VTK JS library "
 "files are not found in wasm SDK builds (2024-06-03)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:814
+#: ../../../../release/_9.7-stripped.md:918
 msgid ""
 "[#19290](https://gitlab.kitware.com/vtk/vtk/-/issues/19290) Revisit vtk-wasm "
 "wheel setup (2024-04-11)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:815
+#: ../../../../release/_9.7-stripped.md:919
 msgid ""
 "[#19296](https://gitlab.kitware.com/vtk/vtk/-/issues/19296) Depth buffer "
 "read using vtkOpenGLRenderWindow::GetZbufferData incorrect on wasm/"
 "Emscripten (2024-04-01)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:816
+#: ../../../../release/_9.7-stripped.md:920
 msgid ""
 "[#18592](https://gitlab.kitware.com/vtk/vtk/-/issues/18592) VTK C++ "
 "Emscripten Binding Config (2023-06-16)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:817
+#: ../../../../release/_9.7-stripped.md:921
 msgid ""
 "[#18724](https://gitlab.kitware.com/vtk/vtk/-/issues/18724) "
 "webassembly(wasm)  example compile error about glew (2023-02-25)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:818
+#: ../../../../release/_9.7-stripped.md:922
 msgid ""
 "[#18829](https://gitlab.kitware.com/vtk/vtk/-/issues/18829) Failed to read "
 "dicom from compiled VTK of emscripten ？ (2023-02-21)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:819
+#: ../../../../release/_9.7-stripped.md:923
 msgid ""
 "[#18706](https://gitlab.kitware.com/vtk/vtk/-/issues/18706) Emscripten vtk: "
 "fatal error: 'vtkSelectPolyData.h' file not found (2022-11-03)"
 msgstr ""
 
-#: ../../../../release/_9.7-stripped.md:820
+#: ../../../../release/_9.7-stripped.md:924
 msgid ""
 "[#17995](https://gitlab.kitware.com/vtk/vtk/-/issues/17995) Loading .vtp "
 "file after compiling with Emscripten (2020-09-03)"
