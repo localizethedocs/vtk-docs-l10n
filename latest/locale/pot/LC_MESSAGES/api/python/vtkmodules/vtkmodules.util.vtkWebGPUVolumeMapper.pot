@@ -1,0 +1,89 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023, VTK Developers
+# This file is distributed under the same license as the VTK package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: VTK latest\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:39+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkWebGPUVolumeMapper.md:1
+msgid "{py:mod}`vtkmodules.util.vtkWebGPUVolumeMapper`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkWebGPUVolumeMapper.py:7
+msgid ""
+"Python base class for WebGPU volume mappers whose picture is rendered by "
+"Python code (see vtkWebGPUExternalVolumeMapper)."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkWebGPUVolumeMapper.md:10
+msgid "Module Contents"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkWebGPUVolumeMapper.md:12
+msgid "Classes"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkWebGPUVolumeMapper.md:18
+msgid ""
+"{py:obj}`VTKPythonWebGPUVolumeMapperBase "
+"<vtkmodules.util.vtkWebGPUVolumeMapper.VTKPythonWebGPUVolumeMapperBase>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkWebGPUVolumeMapper.py:20
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkWebGPUVolumeMapper.py:52
+msgid ""
+"Subclass and override RenderImage(renderer, volume): render the volume as "
+"the renderer's camera sees it and hand the picture to SetImage()."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkWebGPUVolumeMapper.md:24
+msgid "Functions"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkWebGPUVolumeMapper.md:30
+msgid ""
+"{py:obj}`_render_image <vtkmodules.util.vtkWebGPUVolumeMapper._render_image>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkWebGPUVolumeMapper.md:36
+msgid "API"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkWebGPUVolumeMapper.md:49
+msgid ""
+"Bases: {py:obj}"
+"`vtkmodules.vtkRenderingVolumeWebGPU.vtkWebGPUExternalVolumeMapper`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkWebGPUVolumeMapper.py:55
+msgid ""
+"class Fog(VTKPythonWebGPUVolumeMapperBase):\n"
+"    def RenderImage(self, renderer, volume):\n"
+"        w, h = self.GetDepthSize()\n"
+"        depth = numpy.asarray(self.GetDepth()).reshape(h, w)  # bottom row "
+"first\n"
+"        rgba = ...                       # (h, w, 4) float32, premultiplied\n"
+"        self.SetImage(vtkFloatArray(rgba.reshape(-1, 4)), w, h)\n"
+"\n"
+"volume = vtkVolume(mapper=Fog())\n"
+"renderer.AddVolume(volume)\n"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.vtkWebGPUVolumeMapper.md:54
+msgid "Initialization"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/vtkWebGPUVolumeMapper.py:65
+msgid "Overridden by subclasses: render the picture and call SetImage()."
+msgstr ""

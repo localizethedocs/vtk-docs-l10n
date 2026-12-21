@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:43+0000\n"
+"POT-Creation-Date: 2026-12-21 17:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -37,8 +37,7 @@ msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:15
 msgid ""
-"named colors -- ``color=\"tomato\"``, resolved "
-"via :mod:`vtkmodules.util.colors`"
+"named colors -- ``color=\"tomato\"``, resolved via :class:`vtkNamedColors`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:16
@@ -88,7 +87,7 @@ msgid "{py:obj}`_Delegating <vtkmodules.util.views_scivis._Delegating>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:20
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:149
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:138
 msgid "Route properties to the object that owns them."
 msgstr ""
 
@@ -99,7 +98,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:24
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:196
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:185
 msgid "``vtkSurfaceRepresentation`` with named colors and property delegation."
 msgstr ""
 
@@ -108,7 +107,7 @@ msgid "{py:obj}`ScalarBars <vtkmodules.util.views_scivis.ScalarBars>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:28
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:238
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:227
 msgid "``vtkScivisScalarBars`` as a sequence of the bars it is maintaining."
 msgstr ""
 
@@ -117,7 +116,7 @@ msgid "{py:obj}`Widgets <vtkmodules.util.views_scivis.Widgets>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:32
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:279
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:276
 msgid "``vtkScivisWidgets`` as a sequence, whose adders take callbacks."
 msgstr ""
 
@@ -128,7 +127,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:36
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:361
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:358
 msgid ""
 "``vtkLookupTableManager`` as the mapping of array name to color map it is."
 msgstr ""
@@ -138,7 +137,7 @@ msgid "{py:obj}`_Block <vtkmodules.util.views_scivis._Block>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:40
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:417
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:414
 msgid "One block of a composite dataset, as something to set properties on."
 msgstr ""
 
@@ -148,7 +147,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:44
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:472
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:469
 msgid "``vtkBlockProperties`` indexed by block."
 msgstr ""
 
@@ -159,7 +158,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:48
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:498
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:495
 msgid ""
 "``vtkGridAxesRepresentation`` with named colors and property delegation."
 msgstr ""
@@ -171,7 +170,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:52
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:540
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:537
 msgid ""
 "``vtkTextOverlayRepresentation`` with named colors and property delegation."
 msgstr ""
@@ -181,7 +180,7 @@ msgid "{py:obj}`ScivisView <vtkmodules.util.views_scivis.ScivisView>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:56
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:574
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:571
 msgid "``vtkScivisView`` with named colors, ``size``, ``show()``."
 msgstr ""
 
@@ -192,7 +191,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:60
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:664
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:661
 msgid "``vtkVolumeRepresentation`` with property delegation."
 msgstr ""
 
@@ -207,79 +206,63 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:72
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:120
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:116
 msgid "Build a representation for *representation_type*."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:74
-msgid "{py:obj}`_resolve_color <vtkmodules.util.views_scivis._resolve_color>`"
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:76
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:127
-msgid "Return an ``(r, g, b)`` tuple for *color*."
-msgstr ""
-
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:78
 msgid "{py:obj}`_wrapped_base <vtkmodules.util.views_scivis._wrapped_base>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:80
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:134
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:76
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:123
 msgid "The VTK class behind an override class."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:82
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:78
 msgid ""
 "{py:obj}`_check_property <vtkmodules.util.views_scivis._check_property>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:84
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:141
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:80
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:130
 msgid "Raise for a keyword argument nothing on *obj* owns."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:86
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:82
 msgid "{py:obj}`_observe <vtkmodules.util.views_scivis._observe>`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:88
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:269
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:84
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:266
 msgid "Report what a widget is worth, rather than that it was interacted with."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:92
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:88
 msgid "Data"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:98
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:94
 msgid ""
 "{py:obj}`REPRESENTATION_TYPES "
 "<vtkmodules.util.views_scivis.REPRESENTATION_TYPES>`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:104
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:100
 msgid "API"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:110
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:106
 msgid "None"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:122
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:118
 msgid ""
 "Accepts ``None`` (a surface representation), a name "
 "from :data:`REPRESENTATION_TYPES`, or a representation class."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:129
-msgid ""
-"*color* is either a 3-sequence with components in ``[0, 1]`` or a snake_case "
-"named color from :mod:`vtkmodules.util.colors` (e.g. ``\"tomato\"``, "
-"``\"steel_blue\"``)."
-msgstr ""
-
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:136
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:125
 msgid ""
 "The override classes below add properties of their own -- named colors, and "
 "anything reached by delegation -- that the wrapped class knows nothing "
@@ -287,7 +270,7 @@ msgid ""
 "that class, not this one."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:143
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:132
 msgid ""
 "Attribute assignment on a Python subclass of a VTK object quietly creates an "
 "instance attribute, which would turn a misspelled keyword argument into a "
@@ -295,7 +278,7 @@ msgid ""
 "that they fail where the mistake was made."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:151
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:140
 msgid ""
 "The C++ classes carry only what it takes to make data visible and legible; "
 "everything else lives on the actor, property, mapper or filter underneath. "
@@ -304,7 +287,7 @@ msgid ""
 "where flat keyword arguments are the whole point."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:157
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:146
 msgid ""
 "So an attribute this class does not define is looked for on each delegate in "
 "turn, and set on the first that has it.  ``rep.specular = 0.3`` and "
@@ -312,31 +295,31 @@ msgid ""
 "nobody owns still fails, naming the delegates it looked in."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:151
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:198
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:419
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:500
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:542
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:576
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:666
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:140
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:187
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:416
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:497
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:539
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:573
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:663
 msgid "Initialization"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:155
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:202
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:504
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:546
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:580
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:670
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:144
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:191
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:501
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:543
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:577
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:667
 msgid "Accept in the constructor everything assignment accepts."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:157
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:204
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:506
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:548
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:582
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:672
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:146
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:193
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:503
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:545
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:579
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:669
 msgid ""
 "VTK builds its own constructor keyword handling from the properties a class "
 "declares, and it runs before any Python attribute assignment -- so it never "
@@ -345,23 +328,23 @@ msgid ""
 "here instead, which puts the two back in step."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:163
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:210
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:512
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:554
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:588
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:678
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:152
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:199
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:509
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:551
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:585
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:675
 msgid ""
 "A dict value configures the sub-object of that name, so the grouping the C++ "
 "API has is available at construction too::"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:166
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:213
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:515
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:557
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:591
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:681
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:155
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:202
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:512
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:554
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:588
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:678
 msgid ""
 "view = vtkScivisView(\n"
 "    window_title=\"demo\",\n"
@@ -370,76 +353,76 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:172
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:219
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:521
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:563
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:597
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:687
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:161
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:208
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:518
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:560
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:594
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:684
 msgid ""
 "There is no way to spell that as a keyword name -- ``selector.mode=`` is a "
 "syntax error -- and a dict means nothing to an ordinary VTK property, so "
 "there is nothing for it to collide with."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:161
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:150
 msgid "()"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:193
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:182
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.views_scivis._Delegating`, {py:obj}"
 "`vtkmodules.vtkViewsScivis.vtkSurfaceRepresentation`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:208
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:197
 msgid "('GetProperty', 'GetGeometryFilter', 'GetActor')"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:235
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:224
 msgid "Bases: {py:obj}`vtkmodules.vtkViewsScivis.vtkScivisScalarBars`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:240
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:229
 msgid ""
 "``len(view.scalar_bars)`` and iterating over it read the bars the view has "
 "made, which is what reporting on them looks like::"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:243
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:232
 msgid ""
 "for bar in view.scalar_bars:\n"
 "    print(bar.title, bar.lookup_table.range)\n"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:246
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:235
 msgid ""
 "A bar's title is the array it is labelled with.  Use ``GetActor(name, "
 "association)`` to reach one for a particular array instead."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:253
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:250
 msgid "The bar at a position, or the one labelled with an array."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:255
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:252
 msgid ""
 "A plain name finds the bar for that array whatever attributes it came from; "
 "pass ``(name, association)`` to say which."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:271
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:268
 msgid ""
 "VTK's AddObserver does not keep the Python callable alive, so the closures "
 "are stashed on the widget; dropping them makes the callback stop firing with "
 "nothing to show why."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:276
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:273
 msgid "Bases: {py:obj}`vtkmodules.vtkViewsScivis.vtkScivisWidgets`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:281
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:278
 msgid ""
 "Each adder accepts ``callback`` and ``end_callback``.  The first is called "
 "while the widget is being dragged, the second when the drag finishes -- "
@@ -448,49 +431,49 @@ msgid ""
 "event::"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:287
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:284
 msgid ""
 "view.widgets.AddDistance(callback=lambda d: print(f\"{d:.3f}\"))\n"
 "view.widgets.AddPlane(end_callback=clip.SetClipFunction)\n"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:302
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:299
 msgid "A ruler the user clicks the ends of; reports the distance."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:310
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:307
 msgid "Three points the user clicks; reports the angle between them."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:318
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:315
 msgid "A label pointing at a place; reports where it now points."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:326
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:323
 msgid "A line between two points; reports both, in world coordinates."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:334
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:331
 msgid "A plane to cut with; reports it as a vtkPlane, ready to clip by."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:342
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:339
 msgid "A box to crop to; reports the transform it has been dragged into."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:350
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:347
 msgid "A spline through draggable handles; reports it as polydata."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:358
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:355
 msgid "Bases: {py:obj}`vtkmodules.vtkViewsScivis.vtkLookupTableManager`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:363
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:360
 msgid "::"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:365
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:362
 msgid ""
 "view.lookup_table_manager[\"Temperature\"] = my_map\n"
 "\"Temperature\" in view.lookup_table_manager\n"
@@ -498,94 +481,94 @@ msgid ""
 "    ...\n"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:370
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:367
 msgid ""
 "Reading a name that has no map makes one, the "
 "way :class:`collections.defaultdict` does, because that is what the manager "
 "is for -- ``in`` is the way to ask without making one."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:429
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:426
 msgid "('_blocks', '_index')"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:469
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:466
 msgid "Bases: {py:obj}`vtkmodules.vtkViewsScivis.vtkBlockProperties`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:474
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:471
 msgid ""
 "``rep.blocks[3].color = \"tomato\"`` rather than three calls that each "
 "repeat the block index.  The index is the flat index of the block in the "
 "composite dataset, as vtkCompositeDataDisplayAttributes numbers them."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:495
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:492
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.views_scivis._Delegating`, {py:obj}"
 "`vtkmodules.vtkViewsScivis.vtkGridAxesRepresentation`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:510
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:507
 msgid "('GetGridAxesActor',)"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:537
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:534
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.views_scivis._Delegating`, {py:obj}"
 "`vtkmodules.vtkViewsScivis.vtkTextOverlayRepresentation`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:552
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:549
 msgid "('GetTextProperty', 'GetTextActor')"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:571
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:568
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.views_scivis._Delegating`, {py:obj}"
 "`vtkmodules.vtkViewsScivis.vtkScivisView`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:586
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:583
 msgid "('GetLightKit', 'GetOrientationMarkerWidget', 'GetRenderer')"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:653
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:650
 msgid "Add a representation for *input* to the view and return it."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:655
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:652
 msgid ""
 "*input* is a ``vtkAlgorithm`` (its output port is connected) or a "
 "``vtkDataObject``.  Keyword arguments are applied as properties on the "
 "created representation::"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:659
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:656
 msgid ""
 "view.show(sphere, color=\"tomato\", opacity=0.8,\n"
 "          representation=\"surfacewithedges\")\n"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:662
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:659
 msgid ""
 "*representation_type* selects what to build: a name "
 "from :data:`REPRESENTATION_TYPES`, a representation class, or ``None`` for a "
 "surface representation::"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:666
+#: ../../../../../Wrapping/Python/vtkmodules/util/views_scivis.py:663
 msgid ""
 "view.show(wavelet, \"volume\", scalar_opacity_unit_distance=0.8)\n"
 "view.show(wavelet, MyRepresentation)\n"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:661
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:658
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.views_scivis._Delegating`, {py:obj}"
 "`vtkmodules.vtkViewsScivis.vtkVolumeRepresentation`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:676
+#: ../../../api/python/vtkmodules/vtkmodules.util.views_scivis.md:673
 msgid "('GetVolumeProperty', 'GetVolumeMapper', 'GetVolume')"
 msgstr ""

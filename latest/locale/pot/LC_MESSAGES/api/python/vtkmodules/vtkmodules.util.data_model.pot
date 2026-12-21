@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:43+0000\n"
+"POT-Creation-Date: 2026-12-21 17:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -40,7 +40,7 @@ msgid "{py:obj}`_NumpyInterface <vtkmodules.util.data_model._NumpyInterface>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:20
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:141
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:169
 msgid "Lazily resolved handles into ``vtkmodules.numpy_interface``."
 msgstr ""
 
@@ -49,7 +49,7 @@ msgid "{py:obj}`FieldDataBase <vtkmodules.util.data_model.FieldDataBase>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:24
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:217
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:280
 msgid "Python-friendly interface for vtkFieldData and its subclasses."
 msgstr ""
 
@@ -93,7 +93,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:44
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:479
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:542
 msgid ""
 "This is a python friendly wrapper for vtkDataSetAttributes for composite "
 "datasets. Since composite datasets themselves don't have attribute data, but "
@@ -107,7 +107,7 @@ msgid "{py:obj}`DataSet <vtkmodules.util.data_model.DataSet>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:48
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:591
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:654
 msgid "Python-friendly interface for VTK dataset types."
 msgstr ""
 
@@ -116,7 +116,7 @@ msgid "{py:obj}`PointSet <vtkmodules.util.data_model.PointSet>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:52
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:665
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:728
 msgid "DataSet subclass for point-containing datasets."
 msgstr ""
 
@@ -126,7 +126,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:56
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:686
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:749
 msgid "Python-friendly ``vtkUnstructuredGrid`` with a writable ``cells``."
 msgstr ""
 
@@ -135,7 +135,7 @@ msgid "{py:obj}`ImageData <vtkmodules.util.data_model.ImageData>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:60
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:731
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:794
 msgid "Python-friendly ``vtkImageData`` with numpy access."
 msgstr ""
 
@@ -144,7 +144,7 @@ msgid "{py:obj}`PolyData <vtkmodules.util.data_model.PolyData>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:64
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:747
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:824
 msgid "Python-friendly ``vtkPolyData`` with numpy access."
 msgstr ""
 
@@ -153,7 +153,7 @@ msgid "{py:obj}`RectilinearGrid <vtkmodules.util.data_model.RectilinearGrid>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:68
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:763
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:880
 msgid "Python-friendly ``vtkRectilinearGrid`` with numpy access."
 msgstr ""
 
@@ -164,7 +164,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:72
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:813
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:930
 msgid ""
 "Wrapper for a vtkCompositeDataIterator class to satisfy the python iterator "
 "protocol. This iterator iterates over non-empty leaf nodes. To iterate over "
@@ -178,7 +178,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:76
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:861
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:978
 msgid "Python-friendly interface for composite VTK datasets."
 msgstr ""
 
@@ -207,7 +207,7 @@ msgid "{py:obj}`StructuredGrid <vtkmodules.util.data_model.StructuredGrid>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:88
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1009
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1126
 msgid "Python-friendly ``vtkStructuredGrid`` with numpy access."
 msgstr ""
 
@@ -216,7 +216,7 @@ msgid "{py:obj}`CellArray <vtkmodules.util.data_model.CellArray>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:92
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1049
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1166
 msgid "Python-friendly ``vtkCellArray`` with a convenient constructor."
 msgstr ""
 
@@ -225,7 +225,7 @@ msgid "{py:obj}`Points <vtkmodules.util.data_model.Points>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:96
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1081
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1198
 msgid "Python-friendly ``vtkPoints`` with a convenient constructor."
 msgstr ""
 
@@ -238,28 +238,90 @@ msgid "{py:obj}`__getattr__ <vtkmodules.util.data_model.__getattr__>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:108
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:207
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:235
 msgid "Keep ``data_model.NoneArray`` and friends working for outside callers."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:112
-msgid "Data"
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:110
+msgid "{py:obj}`_grid_layout <vtkmodules.util.data_model._grid_layout>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:112
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:242
+msgid "The grid layout of the point or cell arrays of a structured dataset."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:114
+msgid ""
+"{py:obj}`_number_of_tuples <vtkmodules.util.data_model._number_of_tuples>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:116
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:249
+msgid ""
+"The number of tuples that the arrays of ``field_data`` must have, or None if "
+"it is not fixed by a dataset."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:118
-msgid "{py:obj}`NUMPY_AVAILABLE <vtkmodules.util.data_model.NUMPY_AVAILABLE>`"
+msgid "{py:obj}`_xarray_layout <vtkmodules.util.data_model._xarray_layout>`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:124
-msgid "API"
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:120
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:256
+msgid "The grid layout of ``field_data`` with names free of its arrays'."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:122
+msgid "{py:obj}`_suffixed <vtkmodules.util.data_model._suffixed>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:124
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:263
+msgid ""
+"Whether ``dim`` is ``base`` with any number of ``_`` appended, "
+"as :func:`_xarray_layout` names it."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:126
+msgid "{py:obj}`_other <vtkmodules.util.data_model._other>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:128
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:270
+msgid ""
+"The first of ``dims`` that is not a component dimension, for an error "
+"message."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:130
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:157
+msgid "{py:obj}`_polydata_cells <vtkmodules.util.data_model._polydata_cells>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:134
+msgid ""
+"{py:obj}`_regular_cell_array "
+"<vtkmodules.util.data_model._regular_cell_array>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:140
+msgid "Data"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:146
+msgid "{py:obj}`NUMPY_AVAILABLE <vtkmodules.util.data_model.NUMPY_AVAILABLE>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:152
+msgid "API"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:158
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:185
 msgid "False"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:143
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:171
 msgid ""
 "These cannot be imported at module scope.  This module is imported by "
 "vtkmodules' override hook while ``vtkCommonDataModel`` is still "
@@ -271,7 +333,7 @@ msgid ""
 "ImportError."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:152
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:180
 msgid ""
 "That ImportError used to be swallowed along with the optional numpy "
 "dependency, silently leaving ``NUMPY_AVAILABLE`` False for the rest of the "
@@ -280,34 +342,63 @@ msgid ""
 "has unwound by the time these names are needed."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:147
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:603
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:175
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:666
 msgid "()"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:167
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:177
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:187
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:229
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:239
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:775
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:873
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:883
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:893
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:903
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:195
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:205
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:215
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:292
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:302
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:892
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:990
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1000
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1010
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1020
 msgid "None"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:214
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:436
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:476
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:588
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:810
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:858
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:244
+msgid ""
+"For the point and cell data of image data, rectilinear grids and structured "
+"grids, returns ``(dims, shape, coords)``: the names and sizes of the grid "
+"dimensions of one array, slowest varying first, and the coordinates of its "
+"points or cell centers as a dict for :class:`xarray.Dataset`. VTK's first "
+"index varies fastest, so the tuples of an array in C order are the grid in "
+"this order. Axes along which the grid has a single point are left out. "
+"Returns None for any other field data, whose arrays have no grid shape."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:253
+msgid ""
+"Axis-aligned image data and rectilinear grids get dimensions ``z``, ``y``, "
+"``x``, each with a 1D coordinate, and a scalar coordinate for an axis that "
+"is left out. Structured grids and image data with a direction matrix get "
+"dimensions ``k``, ``j``, ``i`` and coordinates ``x``, ``y``, ``z`` over all "
+"of them."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:258
+msgid ""
+"Returns ``(layout, component, index)``: the result of :func:`_grid_layout`, "
+"and the names of the component and index dimensions. A dimension or "
+"coordinate whose name is also the name of an array (an array called ``x``, "
+"say) gets ``_`` appended until it is not, so that the arrays keep their "
+"names."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:277
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:499
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:539
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:651
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:927
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:975
 msgid "Bases: {py:obj}`object`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:219
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:282
 msgid ""
 "Provides dict-like access to arrays by name or index, with automatic "
 "metadata (``dataset``, ``association``) propagation. Arrays retrieved via "
@@ -315,34 +406,34 @@ msgid ""
 "association already set."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:224
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:287
 msgid ""
 "This class is the base for ``FieldData``, ``DataSetAttributes``, "
 "``PointData``, and ``CellData`` overrides."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:219
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:441
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:481
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:593
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:667
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:688
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:733
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:749
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:765
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:815
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:863
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1011
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1051
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1083
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:282
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:504
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:544
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:656
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:730
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:751
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:796
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:826
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:882
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:932
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:980
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1128
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1168
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1200
 msgid "Initialization"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:250
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:313
 msgid "Store a *weak* reference to the owning dataset."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:252
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:315
 msgid ""
 "This is a child-to-parent back reference, so it must not keep the dataset "
 "alive.  A strong reference here leaks the whole dataset: when the Python "
@@ -355,153 +446,189 @@ msgid ""
 "uses the same weak reference."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:258
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:321
 msgid "The dataset owning this field data, or None."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:266
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:274
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:329
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:337
 msgid "Implements the [] operator. Accepts an array name or index."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:282
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:345
 msgid "Given an index or name, returns a VTK array with metadata set."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:290
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:508
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:353
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:571
 msgid ""
 "Returns true if the container contains arrays with the given name, false "
 "otherwise"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:298
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:361
 msgid "Returns the names of the arrays as a list."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:306
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:369
 msgid "Returns the arrays as a tuple."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:314
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:377
 msgid "Returns a tuple of pairs (name, array)"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:322
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:385
 msgid "Appends a new array to the dataset attributes."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:330
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:407
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:393
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:470
 msgid "Test dict-like equivalency."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:354
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:417
 msgid "Convert to a :class:`pandas.DataFrame`."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:356
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:419
 msgid ""
 "Single-component arrays become columns directly. Multi-component arrays are "
 "split into columns named ``name_0``, ``name_1``, etc."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:362
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:425
 msgid "Populate from a :class:`pandas.DataFrame`."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:364
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:427
 msgid ""
 "Each column becomes a single-component array. Existing arrays are removed "
 "first."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:370
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:433
 msgid "Convert to an :class:`xarray.Dataset`."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:372
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:435
 msgid ""
-"Single-component arrays get dimension ``(\"index\",)``. Multi-component "
-"arrays get dimensions ``(\"index\", \"component\")``."
+"The point and cell arrays of image data, rectilinear grids and structured "
+"grids keep the shape of the grid. Axis-aligned image data and rectilinear "
+"grids give dimensions ``(\"z\", \"y\", \"x\")`` with 1D coordinates, at the "
+"points or at the cell centers. Structured grids and image data with a "
+"direction matrix give dimensions ``(\"k\", \"j\", \"i\")``, with ``x``, "
+"``y`` and ``z`` coordinates over all of them. Axes along which the grid has "
+"a single point are left out, so a 2D image gives ``(\"y\", \"x\")``."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:378
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:444
+msgid "Other arrays get dimension ``(\"index\",)``."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:446
+msgid "Multi-component arrays get a last ``\"component\"`` dimension."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:448
+msgid ""
+"Arrays keep their names. A dimension or coordinate named like one of them "
+"gets ``_`` appended: with an array called ``x``, the ``x`` dimension of "
+"image data becomes ``x_``."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:441
 msgid "Populate from an :class:`xarray.Dataset`."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:380
-msgid "Each variable becomes an array. Existing arrays are removed first."
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:443
+msgid ""
+"Each variable becomes an array. A variable with the grid dimensions "
+"that :meth:`to_xarray` gives, with or without the ``_`` it may have appended "
+"to them, is flattened in VTK's order, whatever the order of its dimensions; "
+"a ``component`` dimension holds the components. Other variables have one "
+"dimension for the tuples, whatever its name, and an optional second one, "
+"``component``. A variable with any other dimension, such as ``time``, is "
+"refused: select one value of it first."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:386
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:452
+msgid ""
+"The variables of point and cell data must have one tuple per point or cell, "
+"or be a scalar, which fills the array. A variable with only some of the grid "
+"dimensions, such as what ``isel()`` leaves of one, is refused. Nothing is "
+"changed when a variable is refused; otherwise the existing arrays are "
+"removed first."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:449
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.FieldDataBase`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkFieldData`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:393
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:456
 msgid "Bases: {py:obj}`vtkmodules.util.data_model.FieldDataBase`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:400
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:463
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.DataSetAttributesBase`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkDataSetAttributes`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:415
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:478
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.DataSetAttributesBase`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkPointData`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:422
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:485
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.DataSetAttributesBase`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkCellData`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:429
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:492
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.DataSetAttributesBase`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkSideData`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:500
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:563
 msgid "Rescans the contained dataset to update the internal list of arrays."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:516
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:579
 msgid "Returns the names of the arrays as a tuple."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:524
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:587
 msgid "Returns all the arrays as a tuple."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:532
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:595
 msgid "Returns (name, array) pairs as a tuple."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:540
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:548
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:603
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:611
 msgid "Implements the [] operator. Accepts an array name."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:556
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:619
 msgid "Appends a new array to the composite dataset attributes."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:564
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:627
 msgid "Given a name, returns a VTKPartitionedArray."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:572
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:635
 msgid "Iterators on keys"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:593
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:656
 msgid ""
 "Adds ``point_data``, ``cell_data``, and ``field_data`` properties that "
 "return ``DataSetAttributes`` instances with dict-like access to arrays.  "
@@ -509,24 +636,24 @@ msgid ""
 "``association``) automatically."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:598
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:661
 msgid ""
 "This is the base class for ``PointSet``, ``ImageData``, ``RectilinearGrid``, "
 "and their subclasses."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:601
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:664
 msgid ""
 "Examples/home/runner/work/vtk-docs-l10n/vtk-docs-l10n/out/repo/Wrapping/"
-"Python/vtkmodules/util/data_model.py:601: (INFO/1) Duplicate implicit target "
+"Python/vtkmodules/util/data_model.py:664: (INFO/1) Duplicate implicit target "
 "name: \"examples\"."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:603
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:666
 msgid "::"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:605
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:668
 msgid ""
 "pd = vtk.vtkPolyData()\n"
 "# ... populate pd ...\n"
@@ -534,26 +661,26 @@ msgid ""
 "pd.cell_data[\"pressure\"] = numpy_array  # set from numpy\n"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:638
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:701
 msgid "Returns the ``vtkPoints`` owning the coordinate array."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:640
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:703
 msgid ""
 "The underlying data array (``points.data``) is annotated with ``dataset``/"
 "``association`` metadata so it can be passed to algorithms that expect numpy-"
 "interface arrays."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:646
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:709
 msgid "Test equivalency between data objects."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:662
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:725
 msgid "Bases: {py:obj}`vtkmodules.util.data_model.DataSet`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:667
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:730
 msgid ""
 "Uses the ``points`` property from ``DataSet``, which returns a ``vtkPoints`` "
 "object.  The numpy-indexable coordinate array is available as "
@@ -561,24 +688,24 @@ msgid ""
 "``vtkPoints`` with ``vtkPoints(data=...)``."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:683
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:746
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.PointSet`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkUnstructuredGrid`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:688
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:751
 msgid ""
 "Assignment takes a ``(cell_type, vtkCellArray)`` tuple where ``cell_type`` "
 "is either an ``int`` (uniform) or a ``vtkUnsignedCharArray`` (per-cell "
 "types)."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:707
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:770
 msgid "Attributes on the sides between cells, indexed by side id."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:709
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:772
 msgid ""
 "The peer of ``point_data`` and ``cell_data`` for data that lives on a cell's "
 "boundary rather than at its centre or corners -- the flux or the normal "
@@ -589,61 +716,71 @@ msgid ""
 "this works on surface meshes too."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:717
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:780
 msgid ""
 "Assigning an array sizes it by ``GetNumberOfSides()``, which builds the side "
 "numbering if there is not one already."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:720
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:783
 msgid ""
 "grid.side_data[\"flux\"] = numpy_array\n"
 "grid.side_data[\"flux\"] = 0.0          # broadcast over every side\n"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:715
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:778
 msgid "Whether this grid carries any side arrays."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:728
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:791
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.DataSet`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkImageData`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:733
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:796
 msgid ""
 "Adds ``point_data``, ``cell_data``, and ``field_data`` properties for dict-"
 "like array access."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:744
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:821
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.PointSet`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkPolyData`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:749
-msgid "Adds ``point_data``, ``cell_data``, and ``points`` properties."
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:826
+msgid ""
+"Each row of a rectangular integer table defines one cell, for example "
+"``vtkPolyData(points=points, polys=[[0, 1, 2], [1, 3, 2]])``. Use a "
+"vtkCellArray with explicit offsets for mixed-size cells."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:760
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:836
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:846
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:856
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:866
+msgid "'_polydata_cells(...)'"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:877
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.DataSet`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkRectilinearGrid`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:765
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:882
 msgid ""
 "Adds ``x_coordinates``, ``y_coordinates``, and ``z_coordinates`` properties "
 "that can be get/set with numpy arrays or VTK arrays."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:850
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:967
 msgid "Returns attributes from the vtkCompositeDataIterator."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:863
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:980
 msgid ""
 "Provides ``point_data``, ``cell_data``, ``field_data``, and ``points`` "
 "properties that return ``CompositeDataSetAttributes`` or "
@@ -651,110 +788,110 @@ msgid ""
 "yields the non-empty leaf ``vtkDataObject`` instances."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:868
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:985
 msgid ""
 "This is the base class for ``vtkMultiBlockDataSet``, "
 "``vtkPartitionedDataSet``, ``vtkPartitionedDataSetCollection``, and "
 "``vtkOverlappingAMR`` overrides."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:914
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1031
 msgid "Creates an iterator for the contained datasets."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:922
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1039
 msgid ""
 "Returns the attributes specified by the type as a CompositeDataSetAttributes "
 "instance."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:930
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1047
 msgid "Returns the point data as a DataSetAttributes instance."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:938
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1055
 msgid "Returns the cell data as a DataSetAttributes instance."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:946
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1063
 msgid "Returns the field data as a DataSetAttributes instance."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:954
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1071
 msgid "Returns the points as a VTKPartitionedPoints instance."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:962
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1079
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.CompositeDataSetBase`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkPartitionedDataSet`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:977
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1094
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.CompositeDataSetBase`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkPartitionedDataSetCollection`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:992
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1109
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.CompositeDataSetBase`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkOverlappingAMR`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:999
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1116
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.CompositeDataSetBase`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkMultiBlockDataSet`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1006
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1123
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.data_model.PointSet`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkStructuredGrid`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1011
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1128
 msgid ""
 "Adds ``x_coordinates``, ``y_coordinates``, and ``z_coordinates`` read-only "
 "properties that extract coordinate components from the point array and "
 "reshape them to the grid dimensions."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1046
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1163
 msgid "Bases: {py:obj}`vtkmodules.vtkCommonDataModel.vtkCellArray`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1051
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1168
 msgid "Accepts ``offsets`` and ``connectivity`` as keyword arguments::"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1053
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1170
 msgid "ca = vtkCellArray(offsets=[0, 3, 6], connectivity=[0, 1, 2, 3, 4, 5])\n"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1055
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1172
 msgid "Both can be numpy arrays, lists, or ``vtkDataArray`` objects."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1078
+#: ../../../api/python/vtkmodules/vtkmodules.util.data_model.md:1195
 msgid "Bases: {py:obj}`vtkmodules.vtkCommonCore.vtkPoints`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1083
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1200
 msgid ""
 "Accepts point data via the ``data`` keyword argument — as a numpy array, "
 "list of lists, or ``vtkDataArray``::"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1086
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1203
 msgid ""
 "pts = vtkPoints(data=np.array([[0,0,0], [1,0,0]]))\n"
 "pts = vtkPoints(data=[[0,0,0], [1,0,0]])\n"
 "pts = vtkPoints(data=vtk_data_array)\n"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1090
+#: ../../../../../Wrapping/Python/vtkmodules/util/data_model.py:1207
 msgid ""
 "float32 and float64 numpy arrays keep their type, and a C-contiguous one is "
 "used without a copy. Other types (integers, lists) are converted to float64. "

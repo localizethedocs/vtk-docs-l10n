@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:43+0000\n"
+"POT-Creation-Date: 2026-12-21 17:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -751,17 +751,26 @@ msgid ""
 "also a direct child of the `VTKHDF` group. Sub-groups in the `Assembly` "
 "group define the dataset(s) they contain using a [HDF5 symbolic link]"
 "(https://davis.lbl.gov/Manuals/HDF5-1.8.7/UG/"
-"09_Groups.html#HardAndSymbolicLinks) to the top-level datasets. The name of "
-"the link target in the assembly will be the actual name of the block when "
-"read. Any group can have multiple children that are either links to "
-"datasets, or nodes that define datasets deeper in the hierarchy."
+"09_Groups.html#HardAndSymbolicLinks) to the top-level datasets. For PDC, the "
+"target group name provides the dataset name. For MB, the assembly link name "
+"provides the block name. Any group can have multiple children that are "
+"either links to datasets, or nodes that define datasets deeper in the "
+"hierarchy."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:607
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:608
+msgid ""
+"For PDC and MB, both top-level leaf blocks and `Assembly` groups may define "
+"a string `Name` attribute specifying the name used for their "
+"`vtkCompositeDataSet::NAME()` metadata, overriding the HDF5 group name if "
+"defined."
+msgstr ""
+
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:612
 msgid "**Track Creation Order**"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:611
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:616
 msgid ""
 "VTKHDF group, the Assembly group and its children need to track creation "
 "order so we always read them ordered properly. For this, you need to set H5G "
@@ -769,7 +778,7 @@ msgid ""
 "when writing the Assembly."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:615
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:620
 msgid ""
 "While both MB and PDC share a common structure, there is still a slight "
 "distinction in the format between them. This is caused by an internal "
@@ -777,34 +786,34 @@ msgid ""
 "compatible with each other."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:618
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:623
 msgid ""
 "Multiblock define their structure recursively, nesting multiblocks inside of "
 "other multiblocks to achieve multi-level nesting. PDC store their leaf "
 "datasets in an indexed list, and their structure in a separate object."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:620
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:625
 msgid "The dataset list associates an integer index to a dataset object."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:621
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:626
 msgid ""
 "The `vtkDataAssembly`object defines structure using a tree of nodes. Each "
 "node of the tree can be associated to one or more datasets from the indexed "
 "dataset list."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:623
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:628
 msgid ""
 "In practice, for PDC in VTKHDF, a group in the `Assembly` group is either:"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:624
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:629
 msgid "Not a softlink, and represents a node in the vtkDataAssembly tree."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:625
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:630
 msgid ""
 "A softlink that points to a non-composite block group in the `VTKHDF` group. "
 "It represents the association of its parent node in the tree structure with "
@@ -812,7 +821,7 @@ msgid ""
 "`AddDataSetIndex` does in `vtkDataAssembly`."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:627
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:632
 msgid ""
 "This way, a single dataset can be used multiple times in the assembly "
 "without any additional storage cost. Top-level datasets need to set an "
@@ -820,7 +829,7 @@ msgid ""
 "index needs to be globally unique."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:630
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:635
 msgid ""
 "On the other hand, MB structures don't need an index for their leaf "
 "datasets, and an assembly node that is not a softlink represents a nested "
@@ -829,7 +838,7 @@ msgid ""
 "space when a block is referenced multiple times."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:669
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:674
 msgid ""
 "<div align=\"center\">\n"
 "Figure 6. - PartitionedDataSetCollection/MultiBlockDataset VTKHDF File "
@@ -837,11 +846,11 @@ msgid ""
 "</div>\n"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:674
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:679
 msgid "Temporal Data"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:676
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:681
 msgid ""
 "The generic format for all `VTKHDF` temporal data is shown in Figure 7. The "
 "general idea is to take the static formats described above and use them as a "
@@ -855,24 +864,24 @@ msgid ""
 "indicating the number of steps in the temporal dataset."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:686
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:691
 msgid "The `Steps` group is structured as follows:"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:687
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:692
 msgid ""
 "`Values` [dim = (NSteps)]: each entry indicates the time value for the "
 "associated time step."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:689
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:694
 msgid ""
 "`PartOffsets` [dims = (NSteps)]: each entry indicates at which part offset "
 "to start reading the associated time step (relevant for `Unstructured Grid`s "
 "and `Poly Data`)."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:692
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:697
 msgid ""
 "`NumberOfParts` [dims = (NSteps)]: each entry indicates how many parts the "
 "associated time step has (relevant for `Unstructured Grid`s and `Poly "
@@ -881,35 +890,35 @@ msgid ""
 "`NumberOfPartsPerTimeStep x NSteps`."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:696
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:701
 msgid ""
 "`PointOffsets` [dims = (NSteps)]: each entry indicates where in the `VTKHDF/"
 "Points` data set to start reading point coordinates for the associated time "
 "step (relevant for `Unstructured Grid` and `Poly Data`)."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:699
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:704
 msgid ""
 "`CellOffsets` [dims = (NSteps, NTopologies)]: each entry indicates by how "
 "many cells to offset reading into the connectivity offset structures for the "
 "associated time step (relevant for `Unstructured Grid` and `Poly Data`)."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:702
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:708
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:707
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:713
 msgid ""
 "`Unstructured Grid`s only have one set of connectivity data and NTopologies "
 "= 1."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:703
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:709
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:708
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:714
 msgid ""
 "`Poly Data`, however, have `Vertices`,`Lines`, `Polygons` and `Strips` in "
 "that order and therefore NTopologies = 4."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:705
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:710
 msgid ""
 "`ConnectivityIdOffsets` [dims = (NSteps, NTopologies)]: each entry indicates "
 "by how many values to offset reading into the connectivity indexing "
@@ -917,7 +926,7 @@ msgid ""
 "and `Poly Data`)."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:711
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:716
 msgid ""
 "`{Point,Cell,Field}DataOffsets/{ArrayName}` [dims = (NSteps)]: each entry "
 "indicates by how many values to offset reading into the given array for the "
@@ -925,21 +934,21 @@ msgid ""
 "offsetting for the time step is used in its place."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:715
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:720
 msgid ""
 "`FieldDataSizes/{ArrayName}` [dims = (NSteps, 2)]: each entry indicates the "
 "field data component and tuple size. In the absence of a data set, the "
 "maximum number of components and one tuple per step are considered."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:765
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:770
 msgid ""
 "<div align=\"center\">\n"
 "Figure 7. - Temporal Data VTKHDF File Format\n"
 "</div>\n"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:770
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:775
 msgid ""
 "`VTKHDF` group should look exactly as it does for no time steps except that "
 "the main dimensions of the datasets incorporate the potentially evolving "
@@ -948,7 +957,7 @@ msgid ""
 "data. Offset value can be repeated for static data."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:773
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:778
 msgid ""
 "Writing incrementally to `VTKHDF` temporal datasets is relatively "
 "straightforward using the appending functionality of `HDF5` chunked data "
@@ -956,11 +965,11 @@ msgid ""
 "Chunking/index.html))."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:777
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:782
 msgid "Temporal UnstructuredGrid and PolyData"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:779
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:784
 msgid ""
 "Adding data for a new time step works the same way as adding a data for a "
 "new partition: data is added at the end of existing datasets, and a new "
@@ -970,11 +979,11 @@ msgid ""
 "values."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:784
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:789
 msgid "Temporal UnstructuredGrid with polyhedrons"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:786
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:791
 msgid ""
 "Polyhedrons define face cells and a `PolyhedronToFaces` field that links "
 "faces to polyhedrons. When writing a temporal UnstructuredGrid that uses "
@@ -983,17 +992,17 @@ msgid ""
 "PolyhedronToFaceIdOffsets`."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:790
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:795
 msgid ""
 "These fields dictate, for each time step, what the read offset should be "
 "respectively for `FaceConnectivity`, `FaceOffsets` and `PolyhedronToFaceIds`."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:793
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:798
 msgid "Temporal ImageData"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:795
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:800
 msgid ""
 "A particularity of temporal `Image Data` in the format is that the reader "
 "expects an additional prepended dimension considering the time to be the "
@@ -1002,11 +1011,11 @@ msgid ""
 "(number of components)]`."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:800
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:805
 msgid "Temporal RectilinearGrid"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:802
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:807
 msgid ""
 "Datasets `Steps/XCoordinatesOffsets`, `Steps/YCoordinatesOffsets` and `Steps/"
 "ZCoordinatesOffsets` define the read offsets into the `X/Y/ZCoordinates` "
@@ -1014,11 +1023,11 @@ msgid ""
 "default, which means that coordinates are the same as the previous time step."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:804
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:809
 msgid "Temporal StructuredGrid"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:806
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:811
 msgid ""
 "Point positions in the `Points` dataset are added in the first dimension at "
 "every time step. The `Steps/PointOffsets` dataset defines the read offset in "
@@ -1027,7 +1036,7 @@ msgid ""
 "positions are the same as the previous step."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:808
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:813
 msgid ""
 "When point positions are changing between time steps, `Points` is a 5-"
 "dimensional dataset of shape (`NumberOfTimeSteps`, `X dimension`,`Y "
@@ -1035,22 +1044,22 @@ msgid ""
 "between time steps."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:810
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:815
 msgid "Temporal Table"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:812
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:817
 msgid ""
 "In a similar way to `PointDataOffsets` and `CellDataOffsets`, temporal "
 "tables use `Steps/RowDataOffets/<ColumnName>` datasets to store temporal "
 "offsets into `RowData/<ColumnName>` arrays, with 1 value per time step."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:814
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:819
 msgid "Temporal OverlappingAMR"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:816
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:821
 msgid ""
 "Currently only `AMRBox` and `Point/Cell/Field data` can be temporal, not the "
 "`Spacing`. Due to the structure of the OverlappingAMR format, the format "
@@ -1060,30 +1069,30 @@ msgid ""
 "retrieve the `AMRBox`:"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:821
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:826
 msgid ""
 "`AMRBoxOffsets` : each entry indicates by how many AMR box to offset reading "
 "into the `AMRBox`."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:822
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:827
 msgid ""
 "`NumberOfAMRBoxes` : the number of boxes contained in the `AMRBox` for each "
 "timestep."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:873
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:878
 msgid ""
 "<div align=\"center\">\n"
 "Figure 8. - Temporal OverlappingAMR VTKHDF File Format\n"
 "</div>\n"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:877
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:882
 msgid "Temporal composite dataset"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:879
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:884
 msgid ""
 "For temporal composite datasets, there is no top-level `/VTKHDF/Steps` "
 "group, but each block defines its time and offset values in its own `Steps` "
@@ -1091,34 +1100,34 @@ msgid ""
 "the same number of time steps, and the same time values."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:918
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:923
 msgid ""
 "<div align=\"center\">\n"
 "Figure 9. - Temporal Composite DataSet VTKHDF File Format\n"
 "</div>\n"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:922
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:927
 msgid "**Steps defined in multiple Block**"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:925
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:930
 msgid ""
 "Having different value in the attribute `NSteps` of the group `Step` between "
 "Block is not supported."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:929
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:934
 msgid ""
 "Not all blocks need to define a `Steps` group, if a block doesn't have it, a "
 "temporal data array will be considered to be a \"partial\" array."
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:932
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:937
 msgid "Limitations"
 msgstr ""
 
-#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:934
+#: ../../../vtk_file_formats/vtkhdf_file_format/vtkhdf_specifications.md:939
 msgid ""
 "Unlike XML formats, VTKHDF does not support field names containing `/` and "
 "`.` characters, because of a limitation in the HDF5 format specification."
