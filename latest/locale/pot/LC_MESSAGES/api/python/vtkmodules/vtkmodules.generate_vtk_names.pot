@@ -1,0 +1,68 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023, VTK Developers
+# This file is distributed under the same license as the VTK package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: VTK latest\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 18:36+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../api/python/vtkmodules/vtkmodules.generate_vtk_names.md:1
+msgid "{py:mod}`vtkmodules.generate_vtk_names`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/generate_vtk_names.py:7
+msgid ""
+"Write vtkmodules/_vtk_names.py, the table that lets the `vtk` module import "
+"each name lazily."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/generate_vtk_names.py:10
+msgid ""
+"Usage: python -m vtkmodules.generate_vtk_names -o <output> <module> [...]"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/generate_vtk_names.py:10
+msgid "<output>"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/generate_vtk_names.py:10
+msgid "<module>"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/generate_vtk_names.py:12
+msgid ""
+"Run it from the site-packages directory of the build tree. The modules are "
+"given in the order `vtk.py` used to star-import them. When a name is "
+"exported by more than one module, the last one wins, as it did with the star "
+"imports. A module that cannot be imported fails the build."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.generate_vtk_names.md:10
+msgid "Module Contents"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.generate_vtk_names.md:12
+msgid "Functions"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.generate_vtk_names.md:18
+msgid "{py:obj}`public_names <vtkmodules.generate_vtk_names.public_names>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.generate_vtk_names.md:22
+msgid "{py:obj}`main <vtkmodules.generate_vtk_names.main>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.generate_vtk_names.md:28
+msgid "API"
+msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-12 17:12+0000\n"
+"POT-Creation-Date: 2026-12-28 18:36+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -88,8 +88,8 @@ msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:42
 msgid ""
-"{py:obj}`MutableUndirectedGraph <vtkmodules.util.graph."
-"MutableUndirectedGraph>`"
+"{py:obj}`MutableUndirectedGraph "
+"<vtkmodules.util.graph.MutableUndirectedGraph>`"
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:46
@@ -110,87 +110,145 @@ msgid "{py:obj}`_set_arrays <vtkmodules.util.graph._set_arrays>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:64
-#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:255
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:271
 msgid "Populate a vtkDataSetAttributes from a dict of {name: array}."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:68
-msgid "Data"
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:66
+msgid "{py:obj}`_strings_to_vtk <vtkmodules.util.graph._strings_to_vtk>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:70
+msgid ""
+"{py:obj}`_attributes_to_arrays <vtkmodules.util.graph._attributes_to_arrays>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:72
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:295
+msgid "Turn networkx attribute dicts (one per node or edge) into VTK arrays."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:74
-msgid "{py:obj}`Edge <vtkmodules.util.graph.Edge>`"
+msgid ""
+"{py:obj}`_arrays_to_attributes <vtkmodules.util.graph._arrays_to_attributes>`"
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:76
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:302
+msgid "Return ``[(name, values)]`` for the arrays of a vtkDataSetAttributes."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:80
-msgid "API"
+msgid "Data"
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:86
+msgid "{py:obj}`Edge <vtkmodules.util.graph.Edge>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:90
+msgid "{py:obj}`_MISSING <vtkmodules.util.graph._MISSING>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:96
+msgid "API"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:102
 msgid "'namedtuple(...)'"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:205
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:221
 msgid "Convert to a networkx graph."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:207
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:223
 msgid ""
 "Returns an ``nx.DiGraph`` for directed graphs or ``nx.Graph`` for undirected "
-"graphs.  Vertex and edge data arrays are copied as node/edge attributes."
+"graphs.  Vertex and edge data arrays are copied as node/edge attributes: "
+"numbers as Python numbers, multi-component arrays as tuples, and string "
+"arrays as strings. Other arrays are skipped with a warning."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:213
-#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:262
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:229
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:309
 msgid "Bases: {py:obj}`vtkmodules.util.graph._GraphMixin`"
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:247
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:263
 msgid "Populate this graph from a networkx graph."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:249
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:265
 msgid ""
-"Nodes must be contiguous integers ``0..N-1``.  Use ``networkx."
-"convert_node_labels_to_integers()`` first if needed."
+"Nodes must be contiguous integers ``0..N-1``.  Use "
+"``networkx.convert_node_labels_to_integers()`` first if needed."
 msgstr ""
 
-#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:252
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:268
+msgid ""
+"Every node and edge attribute becomes a vertex or edge data array: strings "
+"become a ``vtkStringArray``, numbers (and tuples of numbers) a numeric "
+"array, and booleans a signed char array. Where an attribute is missing on "
+"some nodes or edges, numbers are NaN and strings are empty. Attributes of "
+"other types are skipped with a warning."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:275
 msgid "Existing vertices, edges, and data are replaced."
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:317
-msgid ""
-"Bases: {py:obj}`vtkmodules.util.graph._GraphMixin`, {py:obj}`vtkmodules."
-"vtkCommonDataModel.vtkDirectedGraph`"
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:278
+msgid "'object(...)'"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:327
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:297
+msgid ""
+"Returns ``{name: array}`` with a named VTK array for every attribute that "
+"any node or edge has, in the order they first appear. Everything is "
+"converted here, before the graph changes, so an attribute that can't be "
+"converted is skipped with a warning instead of leaving the graph half built."
+msgstr ""
+
+#: ../../../../../Wrapping/Python/vtkmodules/util/graph.py:304
+msgid ""
+"The values are Python objects, one per tuple: numbers or strings, and tuples "
+"of them for multi-component arrays. Arrays with fewer than ``count`` tuples "
+"are skipped with a warning."
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:364
+msgid ""
+"Bases: {py:obj}`vtkmodules.util.graph._GraphMixin`, {py:obj}"
+"`vtkmodules.vtkCommonDataModel.vtkDirectedGraph`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:374
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.graph._MutableGraphMixin`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkMutableDirectedGraph`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:337
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:384
 msgid ""
-"Bases: {py:obj}`vtkmodules.util.graph._GraphMixin`, {py:obj}`vtkmodules."
-"vtkCommonDataModel.vtkUndirectedGraph`"
+"Bases: {py:obj}`vtkmodules.util.graph._GraphMixin`, {py:obj}"
+"`vtkmodules.vtkCommonDataModel.vtkUndirectedGraph`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:347
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:394
 msgid ""
 "Bases: {py:obj}`vtkmodules.util.graph._MutableGraphMixin`, {py:obj}"
 "`vtkmodules.vtkCommonDataModel.vtkMutableUndirectedGraph`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:357
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:404
 msgid ""
-"Bases: {py:obj}`vtkmodules.util.graph._GraphMixin`, {py:obj}`vtkmodules."
-"vtkCommonDataModel.vtkDirectedAcyclicGraph`"
+"Bases: {py:obj}`vtkmodules.util.graph._GraphMixin`, {py:obj}"
+"`vtkmodules.vtkCommonDataModel.vtkDirectedAcyclicGraph`"
 msgstr ""
 
-#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:367
+#: ../../../api/python/vtkmodules/vtkmodules.util.graph.md:414
 msgid ""
-"Bases: {py:obj}`vtkmodules.util.graph._TreeMixin`, {py:obj}`vtkmodules."
-"vtkCommonDataModel.vtkTree`"
+"Bases: {py:obj}`vtkmodules.util.graph._TreeMixin`, {py:obj}"
+"`vtkmodules.vtkCommonDataModel.vtkTree`"
 msgstr ""

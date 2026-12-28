@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VTK latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-16 08:49+0000\n"
+"POT-Creation-Date: 2026-12-28 18:36+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -38,10 +38,22 @@ msgid "{py:obj}`MakeKey <vtkmodules.util.keys.MakeKey>`"
 msgstr ""
 
 #: ../../../../../Wrapping/Python/vtkmodules/util/keys.py:20
-#: ../../../../../Wrapping/Python/vtkmodules/util/keys.py:30
+#: ../../../../../Wrapping/Python/vtkmodules/util/keys.py:52
 msgid "Given a key type, make a new key of given name and location."
 msgstr ""
 
 #: ../../../api/python/vtkmodules/vtkmodules.util.keys.md:24
+msgid "Data"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.keys.md:30
+msgid "{py:obj}`DataaObjectKey <vtkmodules.util.keys.DataaObjectKey>`"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.keys.md:36
 msgid "API"
+msgstr ""
+
+#: ../../../api/python/vtkmodules/vtkmodules.util.keys.md:42
+msgid "None"
 msgstr ""
